@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_30"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.logan.gallery.view.DownloadPercentView android:id="@id/viewDownloadProgress" android:layout_width="match_parent" android:layout_height="@dimen/dp_4" android:layout_alignParentTop="true" />
+    <RelativeLayout android:id="@id/rootWaringIcon" android:layout_width="wrap_content" android:layout_height="@dimen/dp_30" android:layout_marginLeft="@dimen/dp_40" android:layout_alignParentLeft="true">
+        <ImageView android:id="@id/imgWaringIcon" android:layout_width="@dimen/dp_12" android:layout_height="@dimen/dp_12" android:src="@mipmap/icon_careful" android:layout_centerVertical="true" />
+        <ProgressBar android:id="@id/pbDownload" android:visibility="gone" android:layout_width="@dimen/dp_17" android:layout_height="@dimen/dp_17" android:indeterminateOnly="true" android:indeterminateDrawable="@drawable/loading_toast_progressbar" android:indeterminateBehavior="repeat" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/imgDownloadComplete" android:visibility="gone" android:layout_width="@dimen/dp_17" android:layout_height="@dimen/dp_17" android:src="@mipmap/icon_toast_complete" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rlOperaTips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_30" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+        <TextView android:textSize="@dimen/sp_13" android:textColor="@color/gray_666" android:gravity="center" android:id="@id/tvWaringNoLonger" android:padding="@dimen/dp_3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_10" android:text="@string/Button_Dont_show_again" android:drawableLeft="@mipmap/icon_select_unselected_white" android:drawablePadding="@dimen/dp_8" />
+        <ImageView android:id="@id/btnCloseTips" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:src="@mipmap/icon_close_black" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/rlOperaTips" android:layout_toRightOf="@id/rootWaringIcon">
+        <TextView android:textSize="@dimen/sp_13" android:textColor="@color/gray_666" android:gravity="center_vertical" android:id="@id/tvWaringContent" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_10" android:minHeight="@dimen/dp_30" android:text="@string/Photo_Library_Page_Friendly_Tips_No_permission" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/sp_13" android:textColor="@color/color_007AFF" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tvWaringSetUp" android:padding="@dimen/dp_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_18" android:layout_marginRight="@dimen/dp_15" android:text="@string/Button_Go_to_Settings" />
+    </LinearLayout>
+</RelativeLayout>

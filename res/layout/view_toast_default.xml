@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.atom.common.views.ShadowLayout android:layout_width="wrap_content" android:layout_height="wrap_content" app:yc_cornerRadius="@dimen/dp_4" app:yc_shadowColor="@color/upgrade_dialog_bg" app:yc_shadowLimit="@dimen/dp_2"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_toast_round" android:paddingLeft="@dimen/dp_12" android:paddingTop="@dimen/dp_9" android:paddingRight="@dimen/dp_12" android:paddingBottom="@dimen/dp_9" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/imgTipWarn" android:visibility="gone" android:layout_width="@dimen/dp_22" android:layout_height="@dimen/dp_22" android:layout_marginRight="@dimen/dp_10" android:src="@mipmap/icon_toast_alert2" />
+        <com.atom.common.views.CustomAppCompatTextView android:textSize="@dimen/sp_14" android:textColor="@color/white" android:id="@id/tvTipContent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Waring_TIPS_The_camera_temperature_is_too_high" android:lineSpacingExtra="@dimen/dp_3" app:maxWidth="@dimen/dp_400" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/sp_14" android:textColor="@color/white_70" android:id="@id/tvTipCount" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_6" android:text="(3s)" />
+        <ImageView android:id="@id/imgTipClose" android:padding="@dimen/dp_4" android:visibility="gone" android:layout_width="@dimen/dp_25" android:layout_height="@dimen/dp_25" android:layout_marginLeft="@dimen/dp_10" android:src="@mipmap/icon_close_white" />
+    </LinearLayout>
+</com.atom.common.views.ShadowLayout>

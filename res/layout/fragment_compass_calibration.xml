@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:bind="http://schemas.android.com/apk/res-auto">
+    <View android:background="@color/setting_item_bg" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.atom.common.views.CommonTitleView android:id="@id/view_title" android:layout_width="match_parent" android:layout_height="wrap_content" bind:tvTitle="@string/Settings_Calibration_Compass_Calibration" />
+    <ViewStub android:id="@id/stubNotStart" android:layout="@layout/view_compass_calibration_not_start" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/view_title" />
+    <ViewStub android:id="@id/stubCalibrating" android:layout="@layout/view_compass_calibrating" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/view_title" />
+    <ViewStub android:id="@id/stubFinish" android:layout="@layout/view_compass_calibration_finish" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/view_title" />
+</RelativeLayout>

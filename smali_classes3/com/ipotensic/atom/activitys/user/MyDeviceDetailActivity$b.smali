@@ -1,0 +1,76 @@
+.class public final Lcom/ipotensic/atom/activitys/user/MyDeviceDetailActivity$b;
+.super Lu83;
+.source "SourceFile"
+
+# interfaces
+.implements Lec2;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/ipotensic/atom/activitys/user/MyDeviceDetailActivity;->initObserver()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/ipotensic/atom/activitys/user/MyDeviceDetailActivity;
+
+
+# direct methods
+.method public constructor <init>(Lcom/ipotensic/atom/activitys/user/MyDeviceDetailActivity;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/ipotensic/atom/activitys/user/MyDeviceDetailActivity$b;->a:Lcom/ipotensic/atom/activitys/user/MyDeviceDetailActivity;
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Lu83;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/lang/Void;
+
+    invoke-virtual {p0, p1}, Lcom/ipotensic/atom/activitys/user/MyDeviceDetailActivity$b;->invoke(Ljava/lang/Void;)V
+
+    sget-object p1, Ljk6;->a:Ljk6;
+
+    return-object p1
+.end method
+
+.method public final invoke(Ljava/lang/Void;)V
+    .locals 1
+
+    .line 2
+    iget-object p1, p0, Lcom/ipotensic/atom/activitys/user/MyDeviceDetailActivity$b;->a:Lcom/ipotensic/atom/activitys/user/MyDeviceDetailActivity;
+
+    invoke-static {p1}, Lcom/ipotensic/atom/activitys/user/MyDeviceDetailActivity;->q0(Lcom/ipotensic/atom/activitys/user/MyDeviceDetailActivity;)V
+
+    .line 3
+    iget-object p1, p0, Lcom/ipotensic/atom/activitys/user/MyDeviceDetailActivity$b;->a:Lcom/ipotensic/atom/activitys/user/MyDeviceDetailActivity;
+
+    invoke-static {p1}, Lcom/ipotensic/atom/activitys/user/MyDeviceDetailActivity;->l0(Lcom/ipotensic/atom/activitys/user/MyDeviceDetailActivity;)Lh74;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lh74;->p0()Lis0;
+
+    move-result-object p1
+
+    const-string v0, "0"
+
+    invoke-virtual {p1, v0}, Lis0;->setValue(Ljava/lang/Object;)V
+
+    return-void
+.end method

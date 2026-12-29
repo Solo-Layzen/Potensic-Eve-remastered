@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.logan.streamplayer1.SimpleVideoPlayerView android:id="@id/vodPlayer" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="@dimen/dp_80" />
+    <com.logan.gallery.view.WatermarkEditView android:id="@id/ivVideoThumbnail" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginBottom="@dimen/dp_80" android:layout_centerHorizontal="true" />
+    <RelativeLayout android:id="@id/rvVideoClip" android:layout_width="match_parent" android:layout_height="@dimen/dp_80" android:layout_alignParentBottom="true">
+        <ImageView android:id="@id/ivPlay" android:background="@drawable/shape_black27_4" android:paddingLeft="@dimen/dp_11" android:paddingRight="@dimen/dp_11" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_60" android:src="@mipmap/icon_clip_pager_play" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dp_30" android:paddingHorizontal="@dimen/dp_11" />
+        <HorizontalScrollView android:orientation="horizontal" android:scrollbars="none" android:fadingEdge="horizontal" android:fadingEdgeLength="@dimen/dp_40" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_20" android:fillViewport="true" android:requiresFadingEdge="horizontal" android:layout_toEndOf="@id/ivPlay">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingRight="@dimen/dp_30" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/ivStyle1" android:background="@drawable/selector_watermark_style" android:padding="@dimen/dp_20" android:layout_width="@dimen/dp_60" android:layout_height="@dimen/dp_60" android:src="@mipmap/icon_watermark_style" />
+                <RelativeLayout android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/rootStyle2" android:background="@drawable/selector_watermark_style" android:layout_width="@dimen/dp_150" android:layout_height="@dimen/dp_60" android:layout_marginLeft="@dimen/dp_5">
+                    <include layout="@layout/view_watermark_style2" />
+                </RelativeLayout>
+                <RelativeLayout android:gravity="center" android:id="@id/rootStyle3" android:background="@drawable/selector_watermark_style" android:visibility="gone" android:layout_width="@dimen/dp_150" android:layout_height="@dimen/dp_60" android:layout_marginLeft="@dimen/dp_5">
+                    <include android:id="@id/rootInStyle3" layout="@layout/view_watermark_style3" />
+                </RelativeLayout>
+                <RelativeLayout android:gravity="center" android:id="@id/rootStyle4" android:background="@drawable/selector_watermark_style" android:visibility="gone" android:layout_width="@dimen/dp_150" android:layout_height="@dimen/dp_60" android:layout_marginLeft="@dimen/dp_5">
+                    <include android:id="@id/rootInStyle4" layout="@layout/view_watermark_style4" />
+                </RelativeLayout>
+                <RelativeLayout android:gravity="center" android:id="@id/rootStyle5" android:background="@drawable/selector_watermark_style" android:visibility="gone" android:layout_width="@dimen/dp_150" android:layout_height="@dimen/dp_60" android:layout_marginLeft="@dimen/dp_5">
+                    <include android:id="@id/rootInStyle5" layout="@layout/view_watermark_style5" />
+                </RelativeLayout>
+            </LinearLayout>
+        </HorizontalScrollView>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/layoutTop" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:layout_alignParentTop="true" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/btnBack" android:padding="@dimen/dp_3" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginLeft="@dimen/dp_37" android:layout_marginRight="@dimen/dp_10" android:src="@mipmap/icon_arrow_back" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/sp_14" android:textColor="@color/white" android:gravity="center" android:orientation="horizontal" android:id="@id/tvSave" android:background="@drawable/shape_btn_capture" android:paddingLeft="@dimen/dp_15" android:paddingRight="@dimen/dp_15" android:layout_width="wrap_content" android:layout_height="@dimen/dp_25" android:layout_marginRight="@dimen/dp_20" android:text="@string/Button_Save" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:paddingHorizontal="@dimen/dp_15" />
+    </RelativeLayout>
+</RelativeLayout>

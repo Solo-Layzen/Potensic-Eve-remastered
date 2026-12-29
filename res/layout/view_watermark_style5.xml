@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/ivStyle5" android:padding="@dimen/dp_3" android:layout_width="@dimen/dp_106" android:layout_height="@dimen/dp_48"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/rlUserInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+        <com.atom.common.views.ShadowLayout android:id="@id/slStyle5UserAvatar" android:layout_width="wrap_content" android:layout_height="wrap_content" app:yc_cornerRadius="@dimen/dp_20" app:yc_shadowColor="@color/upgrade_dialog_bg" app:yc_shadowLimit="@dimen/dp_1">
+            <de.hdodenhof.circleimageview.CircleImageView android:id="@id/ivStyle5UserAvatar" android:layout_width="@dimen/dp_20" android:layout_height="@dimen/dp_20" android:src="@mipmap/ic_default_avatar" />
+        </com.atom.common.views.ShadowLayout>
+        <TextView android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tvStyle5UserName" android:paddingLeft="@dimen/dp_8" android:maxWidth="@dimen/dp_100" android:lines="1" android:layout_toRightOf="@id/slStyle5UserAvatar" android:layout_alignTop="@id/slStyle5UserAvatar" android:layout_alignBottom="@id/slStyle5UserAvatar" android:layout_marginEnd="@dimen/dp_5" style="@style/font_white_11" />
+    </RelativeLayout>
+    <ImageView android:id="@id/ivStyle5Model" android:layout_width="wrap_content" android:layout_height="@dimen/dp_20" android:layout_marginTop="@dimen/dp_3" android:src="@drawable/svg_potensic_atom3" android:layout_below="@id/rlUserInfo" android:layout_centerHorizontal="true" />
+</RelativeLayout>

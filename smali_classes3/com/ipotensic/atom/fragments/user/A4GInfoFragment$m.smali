@@ -1,0 +1,80 @@
+.class public final Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$m;
+.super Lu83;
+.source "SourceFile"
+
+# interfaces
+.implements Lec2;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;->initObserver()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;
+
+
+# direct methods
+.method public constructor <init>(Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$m;->a:Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Lu83;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Lsk4;
+
+    invoke-virtual {p0, p1}, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$m;->invoke(Lsk4;)V
+
+    sget-object p1, Ljk6;->a:Ljk6;
+
+    return-object p1
+.end method
+
+.method public final invoke(Lsk4;)V
+    .locals 0
+
+    .line 2
+    iget-object p1, p0, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$m;->a:Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;
+
+    invoke-static {p1}, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;->k0(Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;)Lh74;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lh74;->isConnect()Z
+
+    move-result p1
+
+    if-nez p1, :cond_0
+
+    .line 3
+    iget-object p1, p0, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$m;->a:Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;
+
+    invoke-static {p1}, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;->l0(Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;)V
+
+    .line 4
+    iget-object p1, p0, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$m;->a:Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;
+
+    invoke-virtual {p1}, Lcom/atom/common/base/BaseFragment;->dismissLoadingDialog()V
+
+    :cond_0
+    return-void
+.end method

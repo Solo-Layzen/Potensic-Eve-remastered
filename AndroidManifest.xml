@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="34" android:compileSdkVersionCodename="14" package="com.ipotensic.atom" platformBuildVersionCode="34" platformBuildVersionName="14">
+    <uses-permission android:maxSdkVersion="28" android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-feature android:name="android.hardware.usb.accessory"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN"/>
+    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.ACCESS_MEDIA_LOCATION"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"/>
+    <queries>
+        <package android:name="com.tencent.mm"/>
+    </queries>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="true"/>
+    <uses-feature android:name="android.hardware.camera.front" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false"/>
+    <uses-feature android:name="android.hardware.screen.landscape" android:required="false"/>
+    <uses-feature android:name="android.hardware.wifi" android:required="false"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-feature android:glEsVersion="0x30000" android:required="true"/>
+    <permission android:name="com.ipotensic.atom.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.ipotensic.atom.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="false" android:allowNativeHeapPointerTagging="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="true" android:hardwareAccelerated="true" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:largeHeap="true" android:name="com.ipotensic.atom.MyApplication" android:networkSecurityConfig="@xml/network_security_config" android:requestLegacyExternalStorage="true" android:resizeableActivity="false" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="true" android:theme="@style/Theme.Atom" android:usesCleartextTraffic="true">
+        <uses-library android:name="com.android.future.usb.accessory"/>
+        <meta-data android:name="android.max_aspect" android:value="2.4"/>
+        <meta-data android:name="com.amap.api.v2.apikey" android:value="7ca532c35a45faabf5b59ccece25bd89"/>
+        <service android:name="com.amap.api.location.APSService"/>
+        <meta-data android:name="com.baidu.lbsapi.API_KEY" android:value="wRpBJiEzGODOjzO1xQyYloZYa5iKkMrF"/>
+        <service android:enabled="true" android:name="com.baidu.location.f" android:process=":remote"/>
+        <meta-data android:name="firebase_performance_logcat_enabled" android:value="true"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.ipotensic.atom.activitys.MainActivity" android:screenOrientation="landscape" android:theme="@style/Theme.MainActivity" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:enabled="true" android:exported="true" android:name="com.ipotensic.atom.activitys.SplashActivity" android:screenOrientation="landscape" android:theme="@style/SplashTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:label="Potensic Diag" android:name="com.ipotensic.atom.CrashReportActivity" android:process=":crashreport" android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.ipotensic.atom.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <activity android:name="com.yalantis.ucrop.UCropActivity" android:screenOrientation="portrait" android:theme="@style/UCropTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:name="com.ipotensic.atom.activitys.UsbAttachLaunchActivity" android:screenOrientation="behind" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter>
+                <action android:name="android.hardware.usb.action.USB_ACCESSORY_ATTACHED"/>
+            </intent-filter>
+            <meta-data android:name="android.hardware.usb.action.USB_ACCESSORY_ATTACHED" android:resource="@xml/accessory_filter"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|density" android:launchMode="singleTask" android:name="com.ipotensic.atom.activitys.KernelActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|density" android:launchMode="singleTask" android:name="com.ipotensic.atom.activitys.PairDroneNoteActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="singleTask" android:name="com.ipotensic.atom.activitys.AgoraTestActivity" android:screenOrientation="landscape" android:theme="@style/KernelActivityTheme" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="singleTask" android:name="com.ipotensic.atom.activitys.TestVideoActivity" android:screenOrientation="landscape" android:theme="@style/KernelActivityTheme" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.ipotensic.atom.activitys.web.FlySchoolActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.ipotensic.atom.activitys.user.UserFeedbackActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.web.PrivacyWebActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.web.WebLoadActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.web.HeadWebLoadActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.ipotensic.atom.activitys.user.SelectCountryActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.MyDeviceListActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.MyDeviceDetailActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.Renew4GServiceActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.BootVideoActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.ipotensic.atom.activitys.user.LoginActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.CareServicesDetailActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:launchMode="singleTop" android:name="com.logan.gallery.activitys.GalleryActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.atom.common.ble.GalleryFastTransmitDetailActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.atom.common.ble.GalleryFastTransmitSolutionActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.logan.gallery.activitys.EditPhotoActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="singleTop" android:name="com.ipotensic.atom.activitys.ota.BigPackageActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="singleTop" android:name="com.ipotensic.atom.activitys.user.FlightActivateActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.ipotensic.atom.activitys.FindDroneActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.CareBuyActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.CareWebActivity" android:screenOrientation="portrait" android:theme="@style/CareWebActivityTheme" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.CareBindActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.RcBindActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.RcUnbindActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.FlightBindActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.FlightUnbindActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.replay.FlightReplayActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.replay.FlightReplayDetailActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.CareExchangeActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.DeviceBindDetailActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.CarePackageDetailActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.ota.NoFlyZoneOtaActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.web.RidWebActivity" android:screenOrientation="portrait" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.CareServiceWebActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.atom.common.web.CustomerServiceWebActivity" android:screenOrientation="portrait" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.ipotensic.atom.activitys.user.UserCenterActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.UserWebViewActivity" android:screenOrientation="portrait" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.ipotensic.atom.activitys.user.UserSettingActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.ipotensic.atom.activitys.user.UserUnRegisterActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.atom.common.web.ActivateServiceWebActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.BelongsNoSetActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.UserCountryActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.CareBindFailActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.CareBuyErrorActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.CareBuyUnableActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.ota.AppUpgradeActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.web.UnRegisterPolicyWebActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.MapActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.RcActiveActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.GuidePageActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.CAACRegistrationActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.map.activitys.OfflineMapActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.web.PdfShowActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.logan.gallery.activitys.PanoramaActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.web.ScUomWebActivity" android:screenOrientation="portrait" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:launchMode="singleTop" android:name="com.mobile.auth.gatewayauth.LoginAuthActivity" android:screenOrientation="behind" android:theme="@style/authsdk_activity_dialog"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:launchMode="singleTop" android:name="com.mobile.auth.gatewayauth.activity.AuthWebVeiwActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.ipotensic.atom.activitys.user.OneTapLoginPrivacyActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.A4GServiceWebActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.CareNoRenewActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.CancelUomActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.ContactActivity" android:screenOrientation="landscape" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ipotensic.atom.activitys.user.CameraActivity" android:screenOrientation="portrait" android:theme="@style/AppThemeFullScreen" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <receiver android:name="com.ipotensic.atom.network.NetworkReceive"/>
+        <receiver android:name="com.logan.gallery.utils.sdcard.SDCardReceive"/>
+        <service android:name="com.qiyukf.nimlib.service.NimService" android:process=":core"/>
+        <service android:name="com.qiyukf.nimlib.service.NimService$Aux" android:process=":core"/>
+        <service android:exported="false" android:name="com.qiyukf.nimlib.job.NIMJobService" android:permission="android.permission.BIND_JOB_SERVICE" android:process=":core"/>
+        <receiver android:exported="false" android:name="com.qiyukf.nimlib.service.NimReceiver" android:process=":core"/>
+        <receiver android:exported="false" android:name="com.qiyukf.nimlib.service.ResponseReceiver"/>
+        <service android:name="com.qiyukf.nimlib.service.ResponseService"/>
+        <provider android:authorities="com.ipotensic.atom.unicorn.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.qiyukf.uikit.provider.UnicornProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/ysf_provider"/>
+        </provider>
+        <provider android:authorities="com.ipotensic.atom.qiyukf.ipc.provider.preference" android:exported="false" android:name="com.qiyukf.nimlib.ipc.cp.provider.PreferenceContentProvider"/>
+        <provider android:authorities="com.ipotensic.atom.qiyukf.ipc.provider" android:exported="false" android:name="com.qiyukf.nimlib.ipc.NIMContentProvider" android:process=":core"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:icon="@drawable/ysf_action_bar_icon_transparent" android:name="com.qiyukf.unicorn.ui.activity.ServiceMessageActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.qiyukf.uikit.session.activity.WatchMessagePictureActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.qiyukf.uikit.session.activity.PickImageActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.qiyukf.uikit.common.media.picker.activity.PickerAlbumActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.qiyukf.uikit.common.media.picker.activity.PickerAlbumPreviewActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/ysf_input_panel_take" android:name="com.qiyukf.uikit.common.media.picker.activity.PreviewImageFromCameraActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/ysf_activity_file_download" android:name="com.qiyukf.unicorn.ui.activity.FileDownloadActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.qiyukf.unicorn.ui.activity.UrlImagePreviewActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.qiyukf.unicorn.ui.activity.CardPopupActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.qiyukf.uikit.session.activity.CaptureVideoActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/ysf_video_play" android:name="com.qiyukf.uikit.session.activity.WatchVideoActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/ysf_leave_activity_label" android:launchMode="singleTop" android:name="com.qiyukf.unicorn.ui.activity.LeaveMessageActivity" android:theme="@style/ysf_leave_msg_theme" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/ysf_watch_picture_activity_label" android:name="com.qiyukf.unicorn.ui.activity.WatchPictureActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/ysf_leave_menu_activity_label" android:name="com.qiyukf.unicorn.ui.activity.LeaveMsgCustomFieldMenuActivity" android:theme="@style/ysf_leave_msg_theme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/ysf_album_activity_label" android:name="com.qiyukf.unicorn.mediaselect.internal.ui.activity.AlbumPreviewActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/ysf_selected_preview_activity_label" android:name="com.qiyukf.unicorn.mediaselect.internal.ui.activity.SelectedPreviewActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/ysf_matiss_activity_label" android:name="com.qiyukf.unicorn.mediaselect.internal.ui.activity.MatisseActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/ysf_pick_file_activity_label" android:name="com.qiyukf.unicorn.fileselect.ui.activity.FilePickerActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/ysf_user_work_sheet_activity_label" android:name="com.qiyukf.unicorn.ui.activity.UserWorkSheetListActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/ysf_work_sheet_detail_activity_label" android:name="com.qiyukf.unicorn.ui.activity.WorkSheetDetailActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.qiyukf.unicorn.ui.activity.WorkSheetAttachListActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.qiyukf.unicorn.ui.activity.WorkSheetImagePreviewActivity" android:screenOrientation="locked" android:theme="@style/ysf_window_theme"/>
+        <service android:name="com.qiyukf.android.extension.servicekeeper.service.ipc.server.IPCCommunicationAndroidService"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <activity android:clearTaskOnLaunch="true" android:name="com.journeyapps.barcodescanner.CaptureActivity" android:screenOrientation="sensorLandscape" android:stateNotNeeded="true" android:theme="@style/zxing_CaptureTheme" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <meta-data android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule" android:value="GlideModule"/>
+        <provider android:authorities="com.ipotensic.atom.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.aliyun.emas.apm.components.ComponentDiscoveryService">
+            <meta-data android:name="com.aliyun.emas.apm.components:com.aliyun.emas.apm.crash.CrashAnalysisRegistrar" android:value="com.aliyun.emas.apm.components.ComponentRegistrar"/>
+            <meta-data android:name="com.aliyun.emas.apm.components:com.aliyun.emas.apm.crash.ndk.CrashAnalysisNdkRegistrar" android:value="com.aliyun.emas.apm.components.ComponentRegistrar"/>
+            <meta-data android:name="com.aliyun.emas.apm.components:com.aliyun.emas.apm.crash.anr.CrashAnalysisAnrRegistrar" android:value="com.aliyun.emas.apm.components.ComponentRegistrar"/>
+        </service>
+        <provider android:authorities="com.ipotensic.atom.apm-lifecycle" android:exported="false" android:multiprocess="true" android:name="com.aliyun.emas.apm.lifecycle.AppLifecycleRegisterProvider" android:permission="com.aliyun.emas.apm.permission.ACCESS_PROVIDER"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <profileable android:shell="true"/>
+        <provider android:authorities="com.ipotensic.atom.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="com.mapbox.maps.loader.MapboxMapsInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="com.mapbox.common.MapboxSDKCommonInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+        </provider>
+        <receiver android:enabled="true" android:exported="false" android:name="com.mapbox.common.location.LocationUpdatesReceiver">
+            <intent-filter>
+                <action android:name="com.mapbox.common.location.LocationUpdatesReceiver.ACTION_PROCESS_LOCATION_UPDATES"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.mapbox.common.LifecycleService"/>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <provider android:authorities="com.github.razerdp.com.ipotensic.atom.BasePopupInitializer" android:exported="false" android:multiprocess="true" android:name="razerdp.basepopup.BasePopupInitializer"/>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+    </application>
+</manifest>

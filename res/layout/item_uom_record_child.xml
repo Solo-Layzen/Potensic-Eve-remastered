@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:id="@id/expandView" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/tvState" android:layout_height="@dimen/dp_50" android:layout_marginLeft="@dimen/dp_25" style="@style/font_white_bold_17" />
+    <TextView android:textColor="@color/verify_code_gray" android:id="@id/tvTime" android:layout_height="@dimen/dp_50" android:layout_marginRight="@dimen/dp_25" android:layout_alignParentRight="true" style="@style/font_white_17" />
+    <View android:id="@id/line" android:layout_marginLeft="@dimen/dp_25" android:layout_alignBottom="@id/tvState" style="@style/line_horizontal" />
+</RelativeLayout>

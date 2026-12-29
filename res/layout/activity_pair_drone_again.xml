@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/setting_item_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/setting_item_bg" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/fragment_pair_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <RelativeLayout android:id="@id/titleConnectRoot" android:background="@color/setting_item_bg" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+        <TextView android:textStyle="bold" android:gravity="center" android:id="@id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/Select_Drone_title" android:layout_centerVertical="true" android:layout_toStartOf="@id/tvRightOpt" android:layout_toEndOf="@id/imgBack" style="@style/font_white_17" />
+        <TextView android:textSize="@dimen/sp_15" android:textColor="@color/white" android:id="@id/tvRightOpt" android:padding="@dimen/dp_8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Button_Enter_the_flight_interface" android:drawablePadding="@dimen/dp_10" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:drawableEnd="@mipmap/icon_logon_next_white" android:layout_marginEnd="@dimen/dp_30" />
+        <ImageView android:id="@id/imgBack" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:src="@mipmap/icon_arrow_back" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dp_30" />
+        <ImageView android:id="@id/ivClose" android:padding="@dimen/dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_outlined_close_white" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/dp_15" />
+    </RelativeLayout>
+</RelativeLayout>

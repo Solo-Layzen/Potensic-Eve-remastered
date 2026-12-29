@@ -1,0 +1,17 @@
+# Distribution, APK et clés de signature (à publier uniquement dans les Releases GitHub)
+dist/
+*.apk
+*.aab
+*.idsig
+*.jks
+*.keystore
+
+# Dossiers générés / de travail
+build/
+unknown/
+original/
+
+# Fichiers système et locaux
+.DS_Store
+Thumbs.db
+*.log

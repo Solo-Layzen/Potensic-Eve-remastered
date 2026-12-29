@@ -1,0 +1,43 @@
+.class public final Lcom/qiyukf/nimlib/biz/d/e/k;
+.super Lcom/qiyukf/nimlib/biz/d/a;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/qiyukf/nimlib/biz/d/a;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public final b()Lcom/qiyukf/nimlib/push/packet/c/b;
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final c()B
+    .locals 1
+
+    const/4 v0, 0x6
+
+    return v0
+.end method
+
+.method public final d()B
+    .locals 1
+
+    const/16 v0, 0x17
+
+    return v0
+.end method

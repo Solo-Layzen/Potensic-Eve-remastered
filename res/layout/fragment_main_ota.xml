@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/bg_ota_upgrade_tip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ivIndicate" android:layout_width="7.0dp" android:layout_height="@dimen/dp_7" android:layout_marginLeft="@dimen/dp_15" android:layout_marginTop="@dimen/dp_17" android:layout_marginRight="@dimen/dp_10" android:src="@drawable/shape_orange_circle" />
+    <TextView android:id="@id/tvOtaTips" android:paddingTop="@dimen/dp_8" android:paddingRight="@dimen/dp_12" android:paddingBottom="@dimen/dp_8" android:maxWidth="@dimen/dp_557" android:layout_toRightOf="@id/ivIndicate" android:paddingVertical="@dimen/dp_8" style="@style/font_white_16" />
+</RelativeLayout>

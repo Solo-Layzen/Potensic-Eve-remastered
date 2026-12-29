@@ -1,0 +1,158 @@
+.class Lcom/mapbox/api/directions/v5/models/$AutoValue_Metadata$Builder;
+.super Lcom/mapbox/api/directions/v5/models/Metadata$Builder;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/mapbox/api/directions/v5/models/$AutoValue_Metadata;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "Builder"
+.end annotation
+
+
+# instance fields
+.field private infoMap:Ljava/util/Map;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private unrecognized:Ljava/util/Map;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Lcom/mapbox/auto/value/gson/SerializableJsonElement;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0}, Lcom/mapbox/api/directions/v5/models/Metadata$Builder;-><init>()V
+
+    return-void
+.end method
+
+.method private constructor <init>(Lcom/mapbox/api/directions/v5/models/Metadata;)V
+    .locals 1
+
+    .line 3
+    invoke-direct {p0}, Lcom/mapbox/api/directions/v5/models/Metadata$Builder;-><init>()V
+
+    .line 4
+    invoke-virtual {p1}, Lcom/mapbox/api/directions/v5/models/DirectionsJsonObject;->unrecognized()Ljava/util/Map;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/mapbox/api/directions/v5/models/$AutoValue_Metadata$Builder;->unrecognized:Ljava/util/Map;
+
+    .line 5
+    invoke-virtual {p1}, Lcom/mapbox/api/directions/v5/models/Metadata;->infoMap()Ljava/util/Map;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/mapbox/api/directions/v5/models/$AutoValue_Metadata$Builder;->infoMap:Ljava/util/Map;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/mapbox/api/directions/v5/models/Metadata;Lcom/mapbox/api/directions/v5/models/$AutoValue_Metadata$1;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1}, Lcom/mapbox/api/directions/v5/models/$AutoValue_Metadata$Builder;-><init>(Lcom/mapbox/api/directions/v5/models/Metadata;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public build()Lcom/mapbox/api/directions/v5/models/Metadata;
+    .locals 3
+
+    .line 1
+    new-instance v0, Lcom/mapbox/api/directions/v5/models/AutoValue_Metadata;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lcom/mapbox/api/directions/v5/models/$AutoValue_Metadata$Builder;->unrecognized:Ljava/util/Map;
+
+    .line 4
+    .line 5
+    iget-object v2, p0, Lcom/mapbox/api/directions/v5/models/$AutoValue_Metadata$Builder;->infoMap:Ljava/util/Map;
+
+    .line 6
+    .line 7
+    invoke-direct {v0, v1, v2}, Lcom/mapbox/api/directions/v5/models/AutoValue_Metadata;-><init>(Ljava/util/Map;Ljava/util/Map;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-object v0
+.end method
+
+.method public infoMap(Ljava/util/Map;)Lcom/mapbox/api/directions/v5/models/Metadata$Builder;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;)",
+            "Lcom/mapbox/api/directions/v5/models/Metadata$Builder;"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lcom/mapbox/api/directions/v5/models/$AutoValue_Metadata$Builder;->infoMap:Ljava/util/Map;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public bridge synthetic unrecognized(Ljava/util/Map;)Lcom/mapbox/api/directions/v5/models/DirectionsJsonObject$Builder;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Lcom/mapbox/api/directions/v5/models/$AutoValue_Metadata$Builder;->unrecognized(Ljava/util/Map;)Lcom/mapbox/api/directions/v5/models/Metadata$Builder;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public unrecognized(Ljava/util/Map;)Lcom/mapbox/api/directions/v5/models/Metadata$Builder;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Lcom/mapbox/auto/value/gson/SerializableJsonElement;",
+            ">;)",
+            "Lcom/mapbox/api/directions/v5/models/Metadata$Builder;"
+        }
+    .end annotation
+
+    .line 2
+    iput-object p1, p0, Lcom/mapbox/api/directions/v5/models/$AutoValue_Metadata$Builder;->unrecognized:Ljava/util/Map;
+
+    return-object p0
+.end method

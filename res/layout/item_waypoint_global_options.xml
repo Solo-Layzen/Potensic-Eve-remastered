@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/tvHead" style="@style/font_white_13" />
+    <TextView android:id="@id/tvDetail" style="@style/font_c4c4c4_11" />
+</LinearLayout>

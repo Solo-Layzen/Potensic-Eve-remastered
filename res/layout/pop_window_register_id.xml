@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@mipmap/bg_pop_rid_top_right" android:paddingLeft="@dimen/dp_15" android:paddingTop="@dimen/dp_18" android:paddingRight="@dimen/dp_15" android:layout_width="460.0dp" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/dp_15"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/tvRidTip" android:paddingBottom="@dimen/dp_10" android:text="@string/Registration_ID_tips" android:letterSpacing="0.06" style="@style/font_white_13" />
+</RelativeLayout>

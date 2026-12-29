@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:paddingTop="@dimen/dp_10" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="left" android:orientation="vertical" android:paddingLeft="@dimen/dp_5" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:id="@id/tvPitchAngle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="俯仰角:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvRollAngle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="翻滚角:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvCompassX" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="地磁X:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvCompassY" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="地磁Y:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvCompassZ" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="地磁Z:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvCompassIntensity" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="地磁强度:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvTofHeight" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TOF高度:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvTofAccuracy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TOF精度:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvTofTemp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TOF温度:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvWindSpeed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="风速:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvWindDirection" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="风向:" style="@style/font_white_12" />
+    </LinearLayout>
+    <LinearLayout android:gravity="left" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:id="@id/tvFlightBatteryVoltage1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="飞机电压1:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvFlightBatteryVoltage2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="飞机电压2:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvRemoterVoltage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="遥控电压:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvRemoterCurrent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="遥控电流:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvRemoterRemainCapacity" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="遥控剩余容量:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvGyroBias" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="陀螺仪温度偏置:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvCare" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" style="@style/font_white_12" />
+        <TextView android:gravity="center" android:id="@id/tvAttitudeMode" android:background="@drawable/bg_button_login_enable" android:paddingLeft="@dimen/dp_5" android:paddingTop="@dimen/dp_2" android:paddingRight="@dimen/dp_5" android:paddingBottom="@dimen/dp_2" android:text="姿态模式起飞" android:paddingHorizontal="@dimen/dp_5" android:paddingVertical="@dimen/dp_2" style="@style/font_white_16" />
+    </LinearLayout>
+    <LinearLayout android:gravity="left" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:id="@id/tvKeyState" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="按键状态:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvKeyFun" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="按键功能:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvLeftRockerHorizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="左摇横:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvLeftRockerVertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="左摇竖:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvRightRockerHorizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="右摇横:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvRightRockerVertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="右摇竖:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvLeftWheel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="左波:" style="@style/font_white_12" />
+        <TextView android:id="@id/tvRightWheel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="右波:" style="@style/font_white_12" />
+        <TextView android:id="@id/rcSaveSN" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="遥控器保存的SN:" style="@style/font_white_12" />
+    </LinearLayout>
+</LinearLayout>

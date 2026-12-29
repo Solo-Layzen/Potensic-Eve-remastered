@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingLeft="@dimen/dp_30" android:paddingTop="@dimen/dp_10" android:paddingRight="@dimen/dp_30" android:paddingBottom="@dimen/dp_10" android:layout_width="match_parent" android:layout_height="50.0dp" android:paddingHorizontal="@dimen/dp_30" android:paddingVertical="@dimen/dp_10"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/tv_country_name" android:layout_marginLeft="@dimen/dp_100" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/font_white_15" />
+    <TextView android:id="@id/tv_country_code" android:layout_marginRight="@dimen/dp_144" app:layout_constraintBottom_toBottomOf="@id/tv_country_name" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/tv_country_name" style="@style/font_white_15" />
+    <ImageView android:id="@id/iv_status" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:layout_marginLeft="@dimen/dp_20" android:src="@mipmap/icon_select_country" android:contentDescription="@null" app:layout_constraintBottom_toBottomOf="@id/tv_country_name" app:layout_constraintLeft_toRightOf="@id/tv_country_code" app:layout_constraintTop_toTopOf="@id/tv_country_name" />
+</androidx.constraintlayout.widget.ConstraintLayout>

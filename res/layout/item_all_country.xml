@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/dp_50"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="center_vertical" android:id="@id/tv_content" android:paddingLeft="@dimen/dp_30" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/font_white_16" />
+    <TextView android:id="@id/tv_area_code" android:visibility="gone" android:layout_marginRight="@dimen/dp_104" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/font_white_15" />
+    <ImageView android:id="@id/iv_select" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:layout_marginRight="@dimen/dp_30" android:src="@mipmap/icon_select_country" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <View android:id="@id/vSelectCountryLine" android:layout_marginLeft="@dimen/dp_30" android:layout_alignParentBottom="true" style="@style/line_horizontal" />
+</RelativeLayout>

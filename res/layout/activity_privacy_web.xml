@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/web_container" android:background="@color/setting_item_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/view_web" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/view_web" />
+    <com.atom.common.views.CommonTitleView android:id="@id/commonTitle" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:layout_marginLeft="@dimen/sp_16" app:left_visibility="visible" app:right_visibility="gone" app:tvTitle="@string/User_Agreement_and_Privacy_Policy_title" />
+    <ScrollView android:id="@id/sv_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_48">
+        <TextView android:textColor="@color/white_90" android:id="@id/tvContent" android:paddingBottom="@dimen/dp_10" android:layout_width="match_parent" android:layout_marginLeft="@dimen/dp_40" android:layout_marginRight="@dimen/dp_40" android:text="@string/agreement_en" android:layout_marginHorizontal="@dimen/dp_40" style="@style/font_white_14" />
+    </ScrollView>
+</FrameLayout>

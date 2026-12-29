@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/layoutTop" android:background="@color/color_gallery_top" android:paddingLeft="@dimen/dp_20" android:paddingRight="@dimen/dp_40" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+        <ImageButton android:id="@id/btnBack" android:background="@null" android:paddingLeft="@dimen/dp_20" android:paddingRight="@dimen/dp_20" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@mipmap/icon_arrow_back" android:paddingHorizontal="@dimen/dp_20" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/layoutGalleryIndicator" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerInParent="true">
+            <TextView android:gravity="center" android:id="@id/tvIndicatorRemote" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginRight="@dimen/dp_27" android:text="@string/Album_Drone" android:singleLine="true" android:drawableLeft="@mipmap/icon_gallery_remote_type_select" android:drawablePadding="@dimen/dp_5" style="@style/font_white_bold_16" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/rootIndicatorLocal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_27" android:alpha="0.7">
+                <TextView android:gravity="center" android:id="@id/tvIndicatorLocal" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/Album_Local" android:drawableLeft="@mipmap/icon_gallery_local_type_select" android:drawablePadding="@dimen/dp_5" style="@style/font_white_bold_16" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/imgIndicatorLocal" android:visibility="gone" android:layout_width="@dimen/dp_15" android:layout_height="@dimen/dp_15" android:layout_marginLeft="@dimen/dp_10" android:src="@mipmap/icon_triangle" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:gravity="center" android:id="@id/tvSelectCount" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Album_Selected" android:layout_centerInParent="true" style="@style/font_white_bold_17" />
+        <TextView android:textSize="@dimen/sp_17" android:textStyle="bold" android:textColor="@color/color_007AFF" android:gravity="center" android:id="@id/tvCancel" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Button_Cancel" android:layout_alignParentRight="true" android:layout_centerInParent="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/llDevice" android:background="@drawable/shape_black_2c_4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/dp_30" android:layout_marginTop="@dimen/dp_9" android:layout_marginRight="@dimen/dp_24" android:layout_alignParentRight="true">
+        <ImageView android:id="@id/ivCloseFastTransmit" android:paddingLeft="@dimen/dp_7" android:paddingRight="@dimen/dp_7" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@mipmap/icon_close_black" android:paddingHorizontal="@dimen/dp_7" />
+        <TextView android:id="@id/tvDeviceName" style="@style/font_white_bold_12" />
+        <TextView android:textStyle="bold" android:id="@id/tvStartConnect" android:paddingLeft="@dimen/dp_8" android:paddingRight="@dimen/dp_8" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_5" android:text="@string/Button_Start" android:paddingHorizontal="@dimen/dp_8" style="@style/font_blue_12" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/layoutGalleryTypeContainer" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/layoutBottom" android:layout_below="@id/layoutTop" />
+    <LinearLayout android:gravity="right" android:orientation="horizontal" android:id="@id/layoutBottom" android:background="@color/color_gallery_top" android:paddingRight="@dimen/dp_35" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:layout_alignParentBottom="true">
+        <ImageButton android:id="@id/btnCollect" android:background="@null" android:layout_width="@dimen/dp_48" android:layout_height="match_parent" android:src="@mipmap/icon_collect" />
+        <ImageButton android:id="@id/btnDownload" android:background="@null" android:layout_width="@dimen/dp_48" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_25" android:layout_marginRight="@dimen/dp_25" android:src="@mipmap/icon_download" />
+        <ImageButton android:id="@id/btnDelete" android:background="@null" android:layout_width="@dimen/dp_48" android:layout_height="match_parent" android:src="@mipmap/icon_delete" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/flGalleryPreview" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

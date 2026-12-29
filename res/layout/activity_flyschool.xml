@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/flySchoolContainer" android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ipotensic.atom.views.WebTitleView android:id="@id/webTitle" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" />
+    <FrameLayout android:id="@id/flWebContainer" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/webTitle" />
+    <FrameLayout android:id="@id/flLanguage" android:visibility="gone" android:layout_width="@dimen/dp_215" android:layout_height="match_parent" android:layout_alignParentRight="true">
+        <View android:layout_gravity="right" android:background="@drawable/shape_select_language_bg" android:layout_width="@dimen/dp_215" android:layout_height="match_parent" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rvLanguage" android:layout_width="@dimen/dp_180" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_15" android:layout_marginTop="@dimen/dp_48" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    </FrameLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvFlight" android:background="@drawable/shape_323232_bg_9" android:visibility="gone" android:layout_width="@dimen/dp_180" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_48" android:layout_centerHorizontal="true" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    <TextView android:textStyle="bold" android:textColor="@color/white_60" android:id="@id/tvPlaceHolder" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Academy_TIPS_Network_Error" android:drawableTop="@mipmap/placeholder_no_network" android:drawablePadding="@dimen/dp_10" android:layout_centerInParent="true" android:translationY="@dimen/dp_20" style="@style/font_white_13" />
+</RelativeLayout>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_horizontal" android:padding="@dimen/dp_15" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ipotensic.atom.views.commonview.CommonSelectionView android:id="@id/csvFpvSwitch" android:layout_width="@dimen/dp_200" android:layout_height="@dimen/dp_35" app:childText1="自适应" app:childText2="2G频段" app:childText3="5G频段" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <Button android:id="@id/btnAllowAllFreq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="允许使用所有子频段" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" />
+    <LinearLayout android:gravity="left|center" android:orientation="vertical" android:id="@id/ll1" android:layout_width="wrap_content" android:layout_height="match_parent" app:layout_constraintLeft_toLeftOf="parent">
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvFpvTransTest" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="图传传输频段探测: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvCurFreq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="cur_freq: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvTx2gChanSnr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="tx_2g_chan_snr: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvTx2gGainA" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="tx_2g_gain_a: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvTx2gGainB" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="tx_2g_gain_b: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvRx2gGainA" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="rx_2g_gain_a: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvRx2gGainB" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="rx_2g_gain_b: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvrRx2gChanSnr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="rx_2g_chan_snr: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvTx2gNoice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="tx_2g_noise: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvRx2gNoice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="rx_2g_noise: " />
+    </LinearLayout>
+    <LinearLayout android:gravity="left|center" android:orientation="vertical" android:id="@id/ll2" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_20" app:layout_constraintLeft_toRightOf="@id/ll1">
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvCurMcs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="cur_mcs: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvTx5gChanSnr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="tx_5g_chan_snr: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvTx5gGainA" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="tx_5g_gain_a: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvTx5gGainB" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="tx_5g_gain_b: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvRx5gGainA" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="rx_5g_gain_a: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvRx5gGainB" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="rx_5g_gain_b: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvRx5gChanSnr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="rx_5g_chan_snr: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvTx5gNoice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="tx_5g_noise: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvRx5gNoice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="rx_5g_noise: " />
+    </LinearLayout>
+    <LinearLayout android:gravity="left|center" android:orientation="vertical" android:id="@id/ll3" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_20" app:layout_constraintLeft_toRightOf="@id/ll2">
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvCurApSnr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="cur_ap_snr: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvCurBandWidth" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="cur_band_width: " />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/white" android:id="@id/tvCurAvailableBand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="cur_available_band: " />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

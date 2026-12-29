@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<stitcher_config>
+    <config_name type="text">stitcher_config_offline</config_name>
+
+    <!-- Detect and match feature number -->
+    <feature_number type="int">350</feature_number>
+
+    <!-- Min match number after RANSAC -->
+    <min_match_number type="int">10</min_match_number>
+
+    <!-- Search area ratio, match_search_area = ratio * image_w_h_average -->
+    <search_area_ratio type="float">0.1</search_area_ratio>
+
+    <!-- Image size used for match and detection, 0 for full resolution -->
+    <match_megapix type="float">0.4</match_megapix>
+
+    <!-- Image size used for finding seams, 0 for full resolution -->
+    <seam_megapix type="float">0.08</seam_megapix>
+
+    <!-- KNN ratio filter  -->
+    <match_dist_ratio type="float">0.1</match_dist_ratio>
+
+    <!-- From 0-100, used to calculate multi blend band number -->
+    <blend_strength type="float">1</blend_strength>
+
+    <!-- Whether to use default rotation without optimization(no match cases) -->
+    <use_default_rotation type="bool">true</use_default_rotation>
+
+    <!-- Whether to use exposure compensation to balance brightness -->
+    <use_expo_compensation type="bool">true</use_expo_compensation>
+</stitcher_config>

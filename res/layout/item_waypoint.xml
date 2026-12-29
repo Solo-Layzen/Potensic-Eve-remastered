@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingLeft="@dimen/dp_7" android:paddingRight="@dimen/dp_7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/dp_7"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv" android:layout_width="@dimen/dp_37" android:layout_height="@dimen/dp_37" android:foreground="@drawable/shape_stroke_green_4" android:src="@mipmap/icon_waypoint_default" />
+    <TextView android:textSize="@dimen/sp_16" android:textColor="@color/white" android:gravity="center" android:id="@id/tvItem" android:layout_width="@dimen/dp_37" android:layout_height="@dimen/dp_37" />
+</RelativeLayout>

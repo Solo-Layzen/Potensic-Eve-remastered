@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/shape_black_12_permission" android:layout_width="340.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ivLink" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_40" android:src="@mipmap/img_connect_wifi_success_link" android:layout_centerHorizontal="true" />
+    <TextView android:id="@id/tvTips" android:layout_marginTop="@dimen/dp_30" android:text="@string/Popup_Connection_succeeded_tips" android:layout_below="@id/ivLink" android:layout_centerHorizontal="true" style="@style/font_white_17" />
+    <TextView android:id="@id/tvCountDown" android:layout_marginTop="@dimen/dp_12" android:layout_marginBottom="@dimen/dp_24" android:layout_below="@id/tvTips" android:layout_centerHorizontal="true" style="@style/font_c4c4c4_13" />
+</RelativeLayout>

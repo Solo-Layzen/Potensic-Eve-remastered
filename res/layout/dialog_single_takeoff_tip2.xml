@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/shape_window_bg_9" android:layout_width="575.0dp" android:layout_height="293.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/tvTitle" android:layout_marginLeft="@dimen/dp_150" android:layout_marginTop="@dimen/dp_20" android:text="@string/Settings_Safety_Take_off_with_One_Hand_title" style="@style/font_white_bold_14" />
+    <ImageView android:id="@id/ivClose" android:padding="@dimen/dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_dialog_close" android:layout_alignParentRight="true" />
+    <RelativeLayout android:id="@id/stickMode1Root" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/tvTitle">
+        <ImageView android:id="@id/ivStickMode1" android:layout_width="@dimen/dp_150" android:layout_height="@dimen/dp_142" android:layout_marginTop="@dimen/dp_10" android:src="@mipmap/icon_single_takeoff_mode1" />
+        <TextView android:textStyle="bold" android:id="@id/tvMode1Describe1" android:layout_marginLeft="@dimen/dp_36" android:layout_marginTop="@dimen/dp_95" android:text="@string/control_introduction_c2" style="@style/font_white_13" />
+        <TextView android:gravity="center" android:id="@id/tvMode1Describe2" android:layout_width="70.0dp" android:layout_marginLeft="@dimen/dp_58" android:layout_marginTop="@dimen/dp_95" android:text="@string/Settings_Control_Control_Stick_Mode_Right_Stick" style="@style/font_white_13" />
+        <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/dp_6" android:layout_marginRight="@dimen/dp_20" android:layout_marginBottom="@dimen/dp_60" android:fillViewport="true" android:layout_toRightOf="@id/ivStickMode1">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/tvCurrentMode1" android:text="@string/Takeoff_with_One_Hand_Control_stick_mode_Mode_1" style="@style/font_gray_12" />
+                <TextView android:id="@id/tvMode1Title" android:layout_marginTop="@dimen/dp_18" android:text="@string/Takeoff_with_One_Hand_Press_and_hold_the_C2_button" style="@style/font_white_12" />
+                <TextView android:id="@id/tvMode1Content1" android:paddingTop="@dimen/dp_2" android:paddingBottom="@dimen/dp_2" android:layout_marginTop="@dimen/dp_8" android:text="@string/Takeoff_with_One_Hand_Release_the_right_stick_first" android:paddingVertical="@dimen/dp_2" style="@style/font_white_12" />
+                <TextView android:id="@id/tvMode1Content2" android:paddingTop="@dimen/dp_2" android:paddingBottom="@dimen/dp_2" android:layout_marginTop="@dimen/dp_4" android:text="@string/Takeoff_with_One_Hand_Release_the_C2_button_first" android:paddingVertical="@dimen/dp_2" style="@style/font_white_12" />
+                <TextView android:id="@id/tvMode1WarningTip" android:layout_marginTop="@dimen/dp_8" android:text="@string/TIPS_Please_confirm_that_the_battery_is_properly_installed_before_flying" style="@style/font_gray_12" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/stickMode2Root" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/tvTitle">
+        <ImageView android:id="@id/ivStickMode2" android:layout_width="@dimen/dp_150" android:layout_height="@dimen/dp_142" android:layout_marginTop="@dimen/dp_10" android:src="@mipmap/icon_single_takeoff_mode2" />
+        <TextView android:textStyle="bold" android:id="@id/tvMode2Describe1" android:layout_marginLeft="@dimen/dp_42" android:layout_marginTop="@dimen/dp_95" android:text="@string/control_introduction_c1" style="@style/font_white_13" />
+        <TextView android:gravity="center" android:id="@id/tvMode2Describe2" android:layout_width="70.0dp" android:layout_marginLeft="@dimen/dp_62" android:layout_marginTop="@dimen/dp_95" android:text="@string/Settings_Control_Control_Stick_Mode_Left_Stick" style="@style/font_white_13" />
+        <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/dp_6" android:layout_marginRight="@dimen/dp_20" android:layout_marginBottom="@dimen/dp_60" android:fillViewport="true" android:layout_toRightOf="@id/ivStickMode2">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <TextView android:id="@id/tvCurrentMode2" android:text="@string/Takeoff_with_One_Hand_Control_stick_mode_Mode_2" android:lineSpacingExtra="@dimen/dp_4" style="@style/font_gray_12" />
+                <TextView android:id="@id/tvMode2Title" android:layout_marginTop="@dimen/dp_18" android:text="@string/Takeoff_with_One_Hand_Press_and_hold_the_C1_button" android:lineSpacingExtra="@dimen/dp_4" style="@style/font_white_12" />
+                <TextView android:id="@id/tvMode2Content1" android:paddingTop="@dimen/dp_2" android:paddingBottom="@dimen/dp_2" android:layout_marginTop="@dimen/dp_8" android:text="@string/Takeoff_with_One_Hand_Release_the_left_stick_first" android:lineSpacingExtra="@dimen/dp_4" android:paddingVertical="@dimen/dp_2" style="@style/font_white_12" />
+                <TextView android:id="@id/tvMode2Content2" android:paddingTop="@dimen/dp_2" android:paddingBottom="@dimen/dp_2" android:layout_marginTop="@dimen/dp_4" android:text="@string/Takeoff_with_One_Hand_Release_the_C1_button_first" android:lineSpacingExtra="@dimen/dp_4" android:paddingVertical="@dimen/dp_2" style="@style/font_white_12" />
+                <TextView android:id="@id/tvMode2WarningTip" android:layout_marginTop="@dimen/dp_8" android:text="@string/TIPS_Please_confirm_that_the_battery_is_properly_installed_before_flying" style="@style/font_gray_12" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </RelativeLayout>
+    <ImageView android:id="@id/imgNext" android:padding="@dimen/dp_3" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginRight="@dimen/dp_37" android:src="@mipmap/icon_single_takeoff_next" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/rootOptLayout" android:layout_width="wrap_content" android:layout_height="@dimen/dp_32" android:layout_marginBottom="@dimen/dp_20" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <TextView android:gravity="center" android:id="@id/tvWaringNoLonger" android:background="@drawable/shape_common_selection_btn_bg" android:layout_width="@dimen/dp_175" android:layout_height="@dimen/dp_32" android:layout_marginRight="@dimen/dp_10" android:text="@string/Button_Dont_show_again" style="@style/font_white_bold_14" />
+        <TextView android:gravity="center" android:id="@id/tvFinish" android:background="@drawable/selector_next_button" android:layout_width="@dimen/dp_175" android:layout_height="@dimen/dp_32" android:text="@string/Button_I_know" style="@style/font_white_bold_14" />
+    </LinearLayout>
+</RelativeLayout>

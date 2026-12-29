@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/shape_window_bg_8" android:layout_width="@dimen/camera_quick_setting_width" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RadioGroup android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rg_camera" android:background="@drawable/shape_window_bg_8_top" android:layout_width="match_parent" android:layout_height="@dimen/dp_50">
+        <RadioButton android:textSize="0.0sp" android:gravity="center" android:id="@id/rb_left" android:paddingTop="@dimen/dp_5" android:paddingBottom="@dimen/dp_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@null" android:drawableTop="@drawable/selector_camera_setting_left" android:layout_weight="1.0" android:paddingVertical="@dimen/dp_5" />
+        <RadioButton android:textSize="0.0sp" android:gravity="center" android:id="@id/rb_right" android:paddingTop="@dimen/dp_5" android:paddingBottom="@dimen/dp_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@null" android:drawableTop="@drawable/selector_camera_setting_right" android:layout_weight="1.0" android:paddingVertical="@dimen/dp_5" />
+    </RadioGroup>
+    <View style="@style/line_horizontal" />
+    <FrameLayout android:id="@id/fl_camera" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

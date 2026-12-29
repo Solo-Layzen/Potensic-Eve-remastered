@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/viewPager2" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <RelativeLayout android:id="@id/layoutTop" android:background="@drawable/shape_preview_details_top" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:layout_alignParentTop="true">
+        <ImageView android:id="@id/btnBack" android:padding="@dimen/dp_3" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginLeft="@dimen/dp_37" android:src="@mipmap/icon_arrow_back" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginRight="@dimen/dp_27" android:layout_alignParentRight="true">
+            <ImageView android:id="@id/btnInfo" android:padding="@dimen/dp_3" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:src="@mipmap/icon_information" />
+            <ImageView android:id="@id/btnStar" android:padding="@dimen/dp_3" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginLeft="@dimen/dp_27" android:src="@mipmap/icon_collect" />
+            <ImageView android:id="@id/btnShare" android:padding="@dimen/dp_3" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginLeft="@dimen/dp_27" android:src="@mipmap/icon_share" />
+        </LinearLayout>
+        <com.atom.common.views.StrokeTextView android:gravity="center" android:id="@id/tvName" android:layout_marginLeft="@dimen/dp_20" android:layout_centerInParent="true" android:layout_marginStart="@dimen/dp_3" app:shadow_color="@color/black_60" app:shadow_radius="1.0" app:showShadow="true" app:stroke_width="@dimen/dp_05" style="@style/font_white_17" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/layoutBottom" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:layout_alignParentBottom="true">
+        <ImageView android:id="@id/ivDelete" android:padding="@dimen/dp_3" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginRight="@dimen/dp_27" android:src="@mipmap/icon_delete" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/ivEditor" android:padding="@dimen/dp_3" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginRight="@dimen/dp_27" android:src="@mipmap/icon_frame" android:layout_toLeftOf="@id/ivDelete" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/ivEditWatermark" android:padding="@dimen/dp_3" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginRight="@dimen/dp_27" android:src="@mipmap/icon_video_watermark" android:layout_toLeftOf="@id/ivDelete" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <androidx.core.widget.NestedScrollView android:id="@id/layoutDetail" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_72" android:fillViewport="true" android:layout_alignParentTop="true" android:layout_alignParentRight="true">
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/layoutContent" android:background="@drawable/shape_half_trans_bottom_corners" android:paddingLeft="@dimen/dp_20" android:paddingTop="@dimen/dp_10" android:paddingRight="@dimen/dp_20" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <lecho.lib.hellocharts.view.LineChartView android:id="@id/flCalHistogramChart" android:layout_width="@dimen/dp_247" android:layout_height="@dimen/dp_53" android:layout_marginTop="@dimen/dp_10" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvContent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_10" android:lineSpacingExtra="@dimen/dp_8" style="@style/font_white_13" />
+            <ImageButton android:layout_gravity="center_horizontal" android:id="@id/btnDismiss" android:background="@null" android:paddingLeft="@dimen/dp_20" android:paddingTop="@dimen/dp_5" android:paddingRight="@dimen/dp_20" android:paddingBottom="@dimen/dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/button_arrow_top" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <FrameLayout android:id="@id/flVideoClipPager" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/shape_black40_circle" android:layout_width="@dimen/dp_70" android:layout_height="@dimen/dp_70"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/barTop" android:layout_width="@dimen/dp_2" android:layout_height="@dimen/dp_22" android:layout_marginTop="@dimen/dp_8" android:max="100" android:progressDrawable="@drawable/progresskbar_style_blue_top" android:layout_centerHorizontal="true" style="@style/Widget.AppCompat.ProgressBar.Horizontal" />
+    <ProgressBar android:id="@id/barBottom" android:layout_width="@dimen/dp_2" android:layout_height="@dimen/dp_22" android:layout_marginBottom="@dimen/dp_8" android:max="100" android:progressDrawable="@drawable/progresskbar_style_blue_bottom" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="@style/Widget.AppCompat.ProgressBar.Horizontal" />
+    <ProgressBar android:id="@id/barLeft" android:layout_width="@dimen/dp_22" android:layout_height="@dimen/dp_2" android:layout_marginLeft="@dimen/dp_8" android:max="100" android:progressDrawable="@drawable/progresskbar_style_blue_left" android:layout_centerVertical="true" style="@style/Widget.AppCompat.ProgressBar.Horizontal" />
+    <ProgressBar android:id="@id/barRight" android:layout_width="@dimen/dp_22" android:layout_height="@dimen/dp_2" android:layout_marginRight="@dimen/dp_8" android:max="100" android:progressDrawable="@drawable/progresskbar_style_blue" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/Widget.AppCompat.ProgressBar.Horizontal" />
+    <ImageView android:id="@id/centerCircle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_rocker_center_gray" android:layout_centerInParent="true" />
+</RelativeLayout>

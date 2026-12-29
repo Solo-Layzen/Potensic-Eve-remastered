@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ivInfo" android:layout_width="300.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_15" android:layout_marginTop="@dimen/dp_50" android:src="@mipmap/img_atom2_smart_trans_en" android:scaleType="fitCenter" android:adjustViewBounds="true" />
+    <RelativeLayout android:background="@drawable/shape_black_17_4" android:paddingBottom="@dimen/dp_20" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_15" android:layout_marginTop="@dimen/dp_20" android:layout_marginRight="@dimen/dp_15" android:layout_marginBottom="@dimen/dp_30" android:layout_toRightOf="@id/ivInfo" android:layout_marginHorizontal="@dimen/dp_15">
+        <androidx.core.widget.NestedScrollView android:scrollbarSize="@dimen/dp_4" android:scrollbarThumbVertical="@drawable/shape_scrollbar" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_22" android:requiresFadingEdge="horizontal">
+            <RelativeLayout android:paddingLeft="@dimen/dp_20" android:paddingRight="@dimen/dp_13" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/tvInfoTitle" android:text="@string/PTD1_SmartTransfer_Introduction" style="@style/font_white_bold_14" />
+                <TextView android:id="@id/tvInfoContent" android:layout_marginTop="@dimen/dp_10" android:text="@string/PTD1_The_PTD_1_remote_controller_does_not_support_SmartTransfer" android:layout_below="@id/tvInfoTitle" style="@style/font_white_14" />
+                <TextView android:id="@id/tvOperateInfoTitle" android:layout_marginTop="@dimen/dp_20" android:text="@string/Gallery_Express_Operational_Guidelines_title" android:layout_below="@id/tvInfoContent" style="@style/font_white_bold_14" />
+                <TextView android:id="@id/tvOperateNum1" android:layout_marginTop="@dimen/dp_10" android:text="1、" android:layout_below="@id/tvOperateInfoTitle" style="@style/font_white_14" />
+                <TextView android:id="@id/tvOperateStep1" android:text="@string/Gallery_Express_Operational_Guidelines_tip1" android:layout_toRightOf="@id/tvOperateNum1" android:layout_alignTop="@id/tvOperateNum1" style="@style/font_white_14" />
+                <TextView android:id="@id/tvOperateNum2" android:layout_marginTop="@dimen/dp_3" android:text="2、" android:layout_below="@id/tvOperateStep1" style="@style/font_white_14" />
+                <TextView android:id="@id/tvOperateStep2" android:text="@string/PTD1_Gallery_Express_Operational_Guidelines_tip2" android:layout_toRightOf="@id/tvOperateNum1" android:layout_alignTop="@id/tvOperateNum2" style="@style/font_white_14" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/llStep3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_0" android:layout_below="@id/tvOperateStep2">
+                    <TextView android:id="@id/tvOperateNum3" android:text="3、" style="@style/font_white_14" />
+                    <TextView android:id="@id/tvOperateStep3" android:text="@string/Gallery_Express_Operational_Guidelines_tip3_1" style="@style/font_white_14" />
+                </LinearLayout>
+                <TextView android:id="@id/tvOperateNum4" android:layout_marginTop="@dimen/dp_3" android:text="4、" android:layout_below="@id/llStep3" style="@style/font_white_14" />
+                <TextView android:id="@id/tvOperateStep4" android:text="@string/Gallery_Express_Operational_Guidelines_tip4" android:layout_toRightOf="@id/tvOperateNum1" android:layout_alignTop="@id/tvOperateNum4" style="@style/font_white_14" />
+            </RelativeLayout>
+        </androidx.core.widget.NestedScrollView>
+    </RelativeLayout>
+</RelativeLayout>

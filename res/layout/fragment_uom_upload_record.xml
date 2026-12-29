@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/colorFiftyPercent" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/layoutTop" android:background="@color/setting_title_bg" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+        <TextView android:layout_marginTop="@dimen/dp_11" android:text="@string/UOM_Flight_dynamics_data_reporting_record" android:layout_centerInParent="true" style="@style/font_white_bold_17" />
+        <ImageView android:id="@id/ivClose" android:padding="@dimen/dp_12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_28" android:layout_marginRight="@dimen/dp_10" android:src="@mipmap/icon_arrow_back" android:layout_alignParentLeft="true" />
+    </RelativeLayout>
+    <FrameLayout android:background="@drawable/bg_round_rectangle" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_40" android:layout_marginTop="@dimen/dp_63" android:layout_marginRight="@dimen/dp_40" android:layout_marginBottom="@dimen/dp_15" android:layout_marginHorizontal="@dimen/dp_40">
+        <TextView android:id="@id/tvTips" android:layout_height="@dimen/dp_50" android:layout_marginLeft="@dimen/dp_25" android:text="@string/UOM_Saves_and_displays_only_the_last_three_days_of_flight_reporting" style="@style/font_small_title_16" />
+        <ExpandableListView android:id="@id/listView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_50" android:groupIndicator="@null" android:childIndicator="@null" android:childDivider="@null" android:divider="@null" />
+        <TextView android:textStyle="bold" android:textColor="@color/white_60" android:gravity="center" android:layout_gravity="center" android:id="@id/tvNone" android:visibility="gone" android:text="@string/UOM_No_data_yet" android:drawableTop="@mipmap/placeholder_no_record" style="@style/font_white_13" />
+    </FrameLayout>
+</FrameLayout>

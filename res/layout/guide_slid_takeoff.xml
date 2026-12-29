@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/imgGuideGif1" android:layout_width="@dimen/dp_400" android:layout_height="@dimen/dp_210" android:layout_marginTop="@dimen/dp_20" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+    <RelativeLayout android:background="@drawable/shape_white_solid_10" android:paddingLeft="@dimen/dp_15" android:paddingTop="@dimen/dp_8" android:paddingRight="@dimen/dp_15" android:paddingBottom="@dimen/dp_8" android:layout_width="@dimen/dp_442" android:layout_height="@dimen/dp_115" android:layout_marginBottom="@dimen/dp_20" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:paddingHorizontal="@dimen/dp_15" android:paddingVertical="@dimen/dp_8">
+        <RelativeLayout android:id="@id/rootTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_6">
+            <TextView android:textStyle="bold" android:gravity="center" android:id="@id/tvNext" android:background="@drawable/shape_blue_4" android:layout_width="@dimen/dp_90" android:layout_height="@dimen/dp_32" android:text="@string/Button_Next" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/font_white_13" />
+            <TextView android:textStyle="bold" android:id="@id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/Guide_Auto_Takeoff_title" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/dp_10" android:layout_toStartOf="@id/tvNext" style="@style/font_black_15" />
+        </RelativeLayout>
+        <androidx.core.widget.NestedScrollView android:orientation="vertical" android:fadingEdge="vertical" android:fadingEdgeLength="@dimen/dp_20" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_14" android:layout_below="@id/rootTitle" android:requiresFadingEdge="vertical">
+            <RelativeLayout android:id="@id/rlContent" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <View android:id="@id/view1" android:background="@drawable/shape_black_circle" android:layout_width="@dimen/dp_6" android:layout_height="@dimen/dp_6" android:layout_marginTop="@dimen/dp_6" />
+                <TextView android:textColor="@color/black" android:id="@id/tv1" android:text="@string/Guide_Auto_Takeoff_tips1" android:layout_marginStart="@dimen/dp_16" style="@style/font_gray_13" />
+                <View android:id="@id/view2" android:background="@drawable/shape_black_circle" android:layout_width="@dimen/dp_6" android:layout_height="@dimen/dp_6" android:layout_marginTop="@dimen/dp_10" android:layout_below="@id/tv1" />
+                <TextView android:textColor="@color/black" android:id="@id/tv2" android:layout_marginTop="@dimen/dp_4" android:text="@string/Guide_Auto_Takeoff_tips2" android:layout_below="@id/tv1" android:layout_marginStart="@dimen/dp_16" style="@style/font_gray_13" />
+            </RelativeLayout>
+        </androidx.core.widget.NestedScrollView>
+    </RelativeLayout>
+</RelativeLayout>

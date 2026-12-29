@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.atom.common.views.localplayer.LocalPlayerView android:id="@id/localPlayerView" android:background="@color/colorFiftyPercent" android:focusable="true" android:focusableInTouchMode="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.atom.common.views.CommonTitleView android:id="@id/title_view" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" app:layout_constraintTop_toTopOf="parent" app:left_icon="@mipmap/icon_outlined_close_white" app:left_visibility="visible" app:right_icon="@mipmap/icon_login_next" app:right_text="@string/Email_Registration_title" app:right_visibility="visible" />
+    <FrameLayout android:id="@id/mainContainer" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/title_view" />
+</androidx.constraintlayout.widget.ConstraintLayout>

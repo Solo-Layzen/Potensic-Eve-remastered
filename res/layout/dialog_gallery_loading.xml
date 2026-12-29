@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.atom.common.views.ShadowLayout android:id="@id/layoutMain" android:layout_width="wrap_content" android:layout_height="wrap_content" app:yc_cornerRadius="@dimen/dp_12" app:yc_shadowColor="@color/color_50D8D8D8" app:yc_shadowLimit="@dimen/dp_4"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/bg_toast_round_12" android:paddingLeft="@dimen/dp_15" android:paddingTop="@dimen/dp_28" android:paddingRight="@dimen/dp_15" android:paddingBottom="@dimen/dp_28" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/dp_136" android:paddingHorizontal="@dimen/dp_15" android:paddingVertical="@dimen/dp_28">
+        <ImageView android:id="@id/ivTips" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_40" android:src="@mipmap/icon_toast_loading" />
+        <TextView android:gravity="center" android:id="@id/tvContent" android:visibility="visible" android:layout_marginTop="@dimen/dp_16" android:text="@string/Toast_Starting_SmartTransfer" style="@style/font_white_17" />
+    </LinearLayout>
+</com.atom.common.views.ShadowLayout>

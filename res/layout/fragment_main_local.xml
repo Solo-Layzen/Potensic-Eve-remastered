@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/localGalleryTitle" android:background="@color/color_gallery_top" android:paddingLeft="@dimen/dp_40" android:paddingRight="@dimen/dp_30" android:layout_width="match_parent" android:layout_height="@dimen/dp_34">
+        <com.google.android.material.tabs.TabLayout android:id="@id/tabLayout" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerInParent="true" app:tabGravity="center" app:tabIndicator="@drawable/bg_tab_indicator_item_baseline" app:tabIndicatorColor="@color/white" app:tabIndicatorFullWidth="false" app:tabIndicatorHeight="@dimen/dp_2" app:tabMaxWidth="@dimen/dp_120" app:tabMinWidth="@dimen/dp_40" app:tabPaddingEnd="@dimen/dp_20" app:tabPaddingStart="@dimen/dp_20" app:tabSelectedTextColor="@color/white" app:tabTextAppearance="@style/font_white_bold_15" app:tabTextColor="@color/white_70">
+            <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Album_All" />
+            <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Album_Video" />
+            <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Album_Photos" />
+            <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Album_Favorites" />
+            <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Album_Edited" />
+        </com.google.android.material.tabs.TabLayout>
+        <ImageButton android:id="@id/btnQuickPass" android:background="@null" android:paddingLeft="@dimen/dp_10" android:paddingRight="@dimen/dp_10" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@mipmap/icon_quick_pass" android:layout_toLeftOf="@id/btnSearchFile" />
+        <ImageButton android:id="@id/btnSearchFile" android:background="@null" android:paddingLeft="@dimen/dp_10" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@mipmap/icon_screen" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <com.logan.gallery.view.GalleryTipView android:id="@id/localGalleryTip" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/viewpager2" android:paddingLeft="@dimen/dp_20" android:paddingRight="@dimen/dp_20" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/dp_10" />
+    <FrameLayout android:id="@id/flSearchContainer" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

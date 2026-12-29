@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/dp_46"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/tvAddWaypointTips" android:visibility="visible" android:layout_marginTop="@dimen/dp_9" android:text="@string/Waypoint_TIPS_Press_C1_button_to_add_waypoint" android:singleLine="true" android:layout_centerHorizontal="true" style="@style/font_c4c4c4_11" />
+    <TextView android:id="@id/tvAddInterestPointTips" android:visibility="visible" android:layout_marginTop="2.0dp" android:text="@string/Waypoint_TIPS_Press_C2_button_to_add_POI" android:singleLine="true" android:layout_below="@id/tvAddWaypointTips" android:layout_alignStart="@id/tvAddWaypointTips" style="@style/font_c4c4c4_11" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/llHeight" android:layout_width="wrap_content" android:layout_height="@dimen/dp_44" android:layout_toLeftOf="@id/guideView">
+        <TextView android:id="@id/tvHeight" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:layout_marginTop="@dimen/dp_5" android:maxWidth="@dimen/dp_100" android:text="@string/Waypoint_Title_Altitude" android:paddingHorizontal="@dimen/dp_12" style="@style/font_white_bold_13" />
+        <TextView android:id="@id/tvHeightValue" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:maxWidth="@dimen/dp_100" android:paddingHorizontal="@dimen/dp_12" style="@style/font_c4c4c4_11" />
+    </LinearLayout>
+    <View android:id="@id/guideView" android:layout_width="@dimen/dp_0" android:layout_height="@dimen/dp_0" android:layout_centerInParent="true" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/llLink" android:layout_width="wrap_content" android:layout_height="@dimen/dp_44" android:layout_toRightOf="@id/guideView">
+        <TextView android:id="@id/tvLink" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:layout_marginTop="@dimen/dp_5" android:maxWidth="@dimen/dp_144" android:text="@string/Waypoint_Link_Waypoint" android:maxLines="1" android:paddingHorizontal="@dimen/dp_12" style="@style/font_white_bold_13" />
+        <TextView android:ellipsize="end" android:id="@id/tvLinkValue" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:maxWidth="@dimen/dp_144" android:maxLines="1" android:paddingHorizontal="@dimen/dp_12" style="@style/font_c4c4c4_11" />
+    </LinearLayout>
+    <com.ipotensic.atom.views.commonview.CommonSeekbarView android:id="@id/csbHeight" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" app:maxText="800m" app:minText="10m" />
+    <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/rvOptions" android:visibility="gone" android:scrollbars="none" android:fadingEdge="horizontal" android:fadingEdgeLength="@dimen/dp_40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:overScrollMode="never" android:requiresFadingEdge="horizontal" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    <TextView android:id="@id/tvEmptyPoints" android:visibility="gone" android:text="@string/TIPS_No_waypoints" android:layout_centerInParent="true" style="@style/font_small_title_13" />
+</RelativeLayout>

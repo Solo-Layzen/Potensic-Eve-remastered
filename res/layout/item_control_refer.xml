@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingTop="@dimen/dp_5" android:paddingBottom="@dimen/dp_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingVertical="@dimen/dp_5"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ipotensic.atom.views.ControlReferView android:id="@id/imgRefer" android:layout_width="@dimen/dp_12" android:layout_height="@dimen/dp_12" android:layout_marginTop="@dimen/dp_4" />
+    <TextView android:id="@id/tvRefer" android:layout_marginLeft="@dimen/dp_20" android:layout_marginRight="@dimen/dp_30" android:layout_toRightOf="@id/imgRefer" android:layout_centerVertical="true" style="@style/font_white_14" />
+</RelativeLayout>

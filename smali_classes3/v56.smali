@@ -1,0 +1,36 @@
+.class public final synthetic Lv56;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lif4;
+
+
+# instance fields
+.field public final synthetic a:Lcom/ipotensic/atom/fragments/kernel/StatusBarFragment;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/ipotensic/atom/fragments/kernel/StatusBarFragment;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lv56;->a:Lcom/ipotensic/atom/fragments/kernel/StatusBarFragment;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Landroid/view/View;Lli0;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lv56;->a:Lcom/ipotensic/atom/fragments/kernel/StatusBarFragment;
+
+    invoke-static {v0, p1, p2}, Lcom/ipotensic/atom/fragments/kernel/StatusBarFragment;->y(Lcom/ipotensic/atom/fragments/kernel/StatusBarFragment;Landroid/view/View;Lli0;)V
+
+    return-void
+.end method

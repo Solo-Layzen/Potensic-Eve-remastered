@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/shape_black_12" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/tvTitle" android:layout_marginTop="@dimen/dp_30" android:text="@string/Popup_drone_has_disconnected_title" android:layout_centerHorizontal="true" style="@style/font_white_bold_17" />
+    <com.atom.common.views.AtMostScrollView android:scrollbarSize="@dimen/dp_4" android:scrollbarThumbVertical="@drawable/shape_scrollbar" android:id="@id/nsContent" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/tvTitle" android:fadeScrollbars="true" android:requiresFadingEdge="horizontal" app:maxHeight="@dimen/dp_170">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/ivLost" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_30" android:src="@mipmap/img_drone_lost" />
+            <TextView android:gravity="center" android:id="@id/tvTips" android:visibility="visible" android:layout_width="match_parent" android:layout_marginLeft="@dimen/dp_40" android:layout_marginTop="@dimen/dp_25" android:layout_marginRight="@dimen/dp_40" android:layout_marginBottom="@dimen/dp_20" android:layout_marginHorizontal="@dimen/dp_40" style="@style/font_white_13" />
+        </LinearLayout>
+    </com.atom.common.views.AtMostScrollView>
+    <TextView android:gravity="center" android:id="@id/tvTips1" android:paddingBottom="@dimen/dp_10" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_150" android:layout_marginLeft="@dimen/dp_40" android:layout_marginRight="@dimen/dp_40" android:layout_below="@id/nsContent" android:layout_marginHorizontal="@dimen/dp_40" style="@style/font_white_13" />
+    <TextView android:gravity="center" android:id="@id/tvFindDrone" android:background="@drawable/shape_blue_4" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/dp_44" android:layout_marginLeft="@dimen/dp_75" android:layout_marginRight="@dimen/dp_75" android:layout_marginBottom="@dimen/dp_30" android:text="@string/Me_Find_My_Drone" android:layout_below="@id/tvTips1" android:layout_marginHorizontal="@dimen/dp_75" style="@style/font_white_bold_17" />
+</RelativeLayout>

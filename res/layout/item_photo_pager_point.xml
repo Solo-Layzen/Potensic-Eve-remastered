@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:layout_width="@dimen/dp_80" android:layout_height="@dimen/dp_80"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/photoView" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@mipmap/album_loading" android:scaleType="centerCrop" />
+    <View android:id="@id/vMask" android:background="@drawable/shape_frame_2_2" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:id="@id/imgSelect" android:visibility="gone" android:layout_width="@dimen/dp_20" android:layout_height="@dimen/dp_20" android:src="@mipmap/icon_item_selected" android:layout_centerInParent="true" />
+</RelativeLayout>

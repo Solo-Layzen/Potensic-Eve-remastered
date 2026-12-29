@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <gradient android:startColor="#201f1f" android:endColor="@color/black" android:angle="270.0" android:type="linear" />
+        </shape>
+    </item>
+    <item>
+        <bitmap android:gravity="center" android:src="@null" />
+    </item>
+    <item>
+        <bitmap android:gravity="center" android:src="@null" />
+    </item>
+    <item android:bottom="@dimen/dp_35">
+        <bitmap android:gravity="bottom" android:src="@null" />
+    </item>
+</layer-list>

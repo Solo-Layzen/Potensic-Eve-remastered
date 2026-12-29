@@ -1,0 +1,7 @@
+.class public interface abstract Llu2;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lyt2;
+.implements Lgv2;

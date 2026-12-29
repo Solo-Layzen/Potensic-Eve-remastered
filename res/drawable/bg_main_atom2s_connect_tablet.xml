@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <bitmap android:gravity="fill" android:src="@mipmap/bg_tablet_home_connect" />
+    </item>
+    <item>
+        <bitmap android:gravity="center" android:src="@mipmap/fg_tablet_home_atom2s_connect" />
+    </item>
+</layer-list>

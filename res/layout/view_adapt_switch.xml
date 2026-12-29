@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_70"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/contentRoot" android:paddingTop="@dimen/dp_12" android:paddingBottom="@dimen/dp_12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dp_25" android:layout_marginEnd="@dimen/dp_25" android:paddingVertical="@dimen/dp_12">
+        <TextView android:id="@id/tvTitle" android:text="@string/Button_4G_Transmission" style="@style/font_white_bold_16" />
+        <com.ipotensic.atom.views.commonview.SwitchButton2 android:id="@id/switchBtn" android:layout_width="@dimen/dp_46" android:layout_height="@dimen/dp_24" android:layout_alignTop="@id/tvTitle" android:layout_alignParentEnd="true" />
+        <TextView android:id="@id/tvContent" android:layout_marginTop="@dimen/dp_12" android:layout_below="@id/tvTitle" android:layout_alignStart="@id/tvTitle" style="@style/font_small_title_13" />
+    </RelativeLayout>
+    <View android:id="@id/line" android:layout_below="@id/contentRoot" style="@style/line_horizontal" />
+</RelativeLayout>

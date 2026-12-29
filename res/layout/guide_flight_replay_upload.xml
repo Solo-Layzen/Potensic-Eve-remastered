@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ivIndicate" android:layout_width="@dimen/dp_53" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_4" android:src="@mipmap/icon_guide_down" android:layout_centerVertical="true" android:rotation="90.0" />
+    <RelativeLayout android:id="@id/rlContent" android:background="@drawable/shape_white_solid_10" android:padding="@dimen/dp_15" android:layout_width="@dimen/dp_384" android:layout_height="wrap_content" android:layout_toRightOf="@id/ivIndicate">
+        <View android:id="@id/view1" android:background="@drawable/shape_black_circle" android:layout_width="@dimen/dp_6" android:layout_height="@dimen/dp_6" android:layout_marginTop="@dimen/dp_5" android:layout_alignTop="@id/tv1" />
+        <TextView android:textColor="@color/black" android:id="@id/tv1" android:layout_marginLeft="@dimen/dp_16" android:text="@string/Guide_Flight_Record_Playback_tips1" style="@style/font_gray_13" />
+        <View android:id="@id/view2" android:background="@drawable/shape_black_circle" android:layout_width="@dimen/dp_6" android:layout_height="@dimen/dp_6" android:layout_marginTop="@dimen/dp_5" android:layout_alignTop="@id/tv2" />
+        <TextView android:textColor="@color/black" android:id="@id/tv2" android:layout_marginLeft="@dimen/dp_16" android:layout_marginTop="@dimen/dp_7" android:text="@string/Guide_Flight_Record_Playback_tips2" android:layout_below="@id/tv1" style="@style/font_gray_13" />
+        <TextView android:textStyle="bold" android:gravity="center" android:id="@id/tvNext" android:background="@drawable/shape_blue_4" android:layout_width="@dimen/dp_90" android:layout_height="@dimen/dp_32" android:layout_marginTop="@dimen/dp_9" android:text="@string/Button_Next" android:layout_below="@id/tv2" android:layout_alignParentRight="true" style="@style/font_white_13" />
+    </RelativeLayout>
+</RelativeLayout>

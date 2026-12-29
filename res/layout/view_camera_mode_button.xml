@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ivSwitchCapture" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginTop="@dimen/dp_3" android:src="@mipmap/icon_photo2_nor" android:layout_centerHorizontal="true" />
+    <com.atom.common.views.StrokeTextView android:textSize="@dimen/sp_12" android:textStyle="bold" android:textColor="@color/selector_camera_mode_param_color" android:gravity="center" android:id="@id/tvSwitchCapture" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_m_3" android:layout_below="@id/ivSwitchCapture" android:layout_alignStart="@id/ivSwitchCapture" android:layout_alignEnd="@id/ivSwitchCapture" app:shadow_color="@color/black_60" app:shadow_radius="1.0" app:showShadow="true" app:stroke_width="@dimen/dp_1" />
+</RelativeLayout>

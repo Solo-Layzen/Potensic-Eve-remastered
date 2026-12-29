@@ -1,0 +1,93 @@
+.class public Lq71$c;
+.super Lq71;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lq71;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lq71;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()Z
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    return v0
+.end method
+
+.method public b()Z
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return v0
+.end method
+
+.method public c(Lus0;)Z
+    .locals 1
+
+    .line 1
+    sget-object v0, Lus0;->c:Lus0;
+
+    .line 2
+    .line 3
+    if-eq p1, v0, :cond_0
+
+    .line 4
+    .line 5
+    sget-object v0, Lus0;->e:Lus0;
+
+    .line 6
+    .line 7
+    if-eq p1, v0, :cond_0
+
+    .line 8
+    .line 9
+    const/4 p1, 0x1
+
+    .line 10
+    return p1
+
+    .line 11
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 12
+    return p1
+.end method
+
+.method public d(ZLus0;Ldf1;)Z
+    .locals 0
+
+    .line 1
+    const/4 p1, 0x0
+
+    .line 2
+    return p1
+.end method

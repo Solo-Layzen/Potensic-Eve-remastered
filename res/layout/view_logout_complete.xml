@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/sp_17" android:textStyle="bold" android:textColor="@color/white_90" android:gravity="center" android:id="@id/tv_logout_tip_success" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_40" android:layout_marginTop="@dimen/dp_103" android:layout_marginRight="@dimen/dp_40" android:text="@string/Me_More_Settings_Cancel_account_canceled_successfully" />
+    <TextView android:textSize="@dimen/sp_17" android:textStyle="bold" android:textColor="@color/white_90" android:gravity="center" android:id="@id/tv_logout_tip_detail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_40" android:layout_marginTop="@dimen/dp_25" android:layout_marginRight="@dimen/dp_40" android:text="@string/Me_More_Settings_Cancel_account_Looking_forward_to_your_next_use" android:layout_below="@id/tv_logout_tip_success" />
+    <TextView android:gravity="center" android:id="@id/btn_logout_complete" android:background="@drawable/bg_button_login_enable" android:layout_width="match_parent" android:layout_height="@dimen/dp_44" android:layout_marginLeft="@dimen/dp_225" android:layout_marginRight="@dimen/dp_225" android:text="@string/Button_Done" android:layout_alignParentBottom="true" style="@style/font_white_bold_17" />
+</RelativeLayout>

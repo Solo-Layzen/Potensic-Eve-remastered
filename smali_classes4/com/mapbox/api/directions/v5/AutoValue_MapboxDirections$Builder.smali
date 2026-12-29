@@ -1,0 +1,416 @@
+.class final Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;
+.super Lcom/mapbox/api/directions/v5/MapboxDirections$Builder;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Builder"
+.end annotation
+
+
+# instance fields
+.field private accessToken:Ljava/lang/String;
+
+.field private clientAppName:Ljava/lang/String;
+
+.field private eventListener:Lhh1;
+
+.field private interceptor:Llq2;
+
+.field private networkInterceptor:Llq2;
+
+.field private routeOptions:Lcom/mapbox/api/directions/v5/models/RouteOptions;
+
+.field private usePostMethod:Ljava/lang/Boolean;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0}, Lcom/mapbox/api/directions/v5/MapboxDirections$Builder;-><init>()V
+
+    return-void
+.end method
+
+.method private constructor <init>(Lcom/mapbox/api/directions/v5/MapboxDirections;)V
+    .locals 1
+
+    .line 3
+    invoke-direct {p0}, Lcom/mapbox/api/directions/v5/MapboxDirections$Builder;-><init>()V
+
+    .line 4
+    invoke-virtual {p1}, Lcom/mapbox/api/directions/v5/MapboxDirections;->accessToken()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->accessToken:Ljava/lang/String;
+
+    .line 5
+    invoke-virtual {p1}, Lcom/mapbox/api/directions/v5/MapboxDirections;->routeOptions()Lcom/mapbox/api/directions/v5/models/RouteOptions;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->routeOptions:Lcom/mapbox/api/directions/v5/models/RouteOptions;
+
+    .line 6
+    invoke-virtual {p1}, Lcom/mapbox/api/directions/v5/MapboxDirections;->clientAppName()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->clientAppName:Ljava/lang/String;
+
+    .line 7
+    invoke-virtual {p1}, Lcom/mapbox/api/directions/v5/MapboxDirections;->interceptor()Llq2;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->interceptor:Llq2;
+
+    .line 8
+    invoke-virtual {p1}, Lcom/mapbox/api/directions/v5/MapboxDirections;->networkInterceptor()Llq2;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->networkInterceptor:Llq2;
+
+    .line 9
+    invoke-virtual {p1}, Lcom/mapbox/api/directions/v5/MapboxDirections;->eventListener()Lhh1;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->eventListener:Lhh1;
+
+    .line 10
+    invoke-virtual {p1}, Lcom/mapbox/api/directions/v5/MapboxDirections;->usePostMethod()Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->usePostMethod:Ljava/lang/Boolean;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/mapbox/api/directions/v5/MapboxDirections;Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$1;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1}, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;-><init>(Lcom/mapbox/api/directions/v5/MapboxDirections;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public accessToken(Ljava/lang/String;)Lcom/mapbox/api/directions/v5/MapboxDirections$Builder;
+    .locals 1
+
+    .line 1
+    if-eqz p1, :cond_0
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->accessToken:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    return-object p0
+
+    .line 6
+    :cond_0
+    new-instance p1, Ljava/lang/NullPointerException;
+
+    .line 7
+    .line 8
+    const-string v0, "Null accessToken"
+
+    .line 9
+    .line 10
+    invoke-direct {p1, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    throw p1
+.end method
+
+.method public build()Lcom/mapbox/api/directions/v5/MapboxDirections;
+    .locals 11
+
+    .line 1
+    iget-object v0, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->accessToken:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    const-string v1, ""
+
+    .line 4
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 8
+    .line 9
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 13
+    .line 14
+    .line 15
+    const-string v1, " accessToken"
+
+    .line 16
+    .line 17
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v1
+
+    .line 24
+    :cond_0
+    iget-object v0, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->routeOptions:Lcom/mapbox/api/directions/v5/models/RouteOptions;
+
+    .line 25
+    .line 26
+    if-nez v0, :cond_1
+
+    .line 27
+    .line 28
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 29
+    .line 30
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 34
+    .line 35
+    .line 36
+    const-string v1, " routeOptions"
+
+    .line 37
+    .line 38
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v1
+
+    .line 45
+    :cond_1
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    .line 46
+    .line 47
+    .line 48
+    move-result v0
+
+    .line 49
+    if-eqz v0, :cond_2
+
+    .line 50
+    .line 51
+    new-instance v2, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections;
+
+    .line 52
+    .line 53
+    iget-object v3, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->accessToken:Ljava/lang/String;
+
+    .line 54
+    .line 55
+    iget-object v4, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->routeOptions:Lcom/mapbox/api/directions/v5/models/RouteOptions;
+
+    .line 56
+    .line 57
+    iget-object v5, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->clientAppName:Ljava/lang/String;
+
+    .line 58
+    .line 59
+    iget-object v6, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->interceptor:Llq2;
+
+    .line 60
+    .line 61
+    iget-object v7, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->networkInterceptor:Llq2;
+
+    .line 62
+    .line 63
+    iget-object v8, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->eventListener:Lhh1;
+
+    .line 64
+    .line 65
+    iget-object v9, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->usePostMethod:Ljava/lang/Boolean;
+
+    .line 66
+    .line 67
+    const/4 v10, 0x0
+
+    .line 68
+    invoke-direct/range {v2 .. v10}, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections;-><init>(Ljava/lang/String;Lcom/mapbox/api/directions/v5/models/RouteOptions;Ljava/lang/String;Llq2;Llq2;Lhh1;Ljava/lang/Boolean;Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$1;)V
+
+    .line 69
+    .line 70
+    .line 71
+    return-object v2
+
+    .line 72
+    :cond_2
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 73
+    .line 74
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    .line 75
+    .line 76
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 77
+    .line 78
+    .line 79
+    const-string v3, "Missing required properties:"
+
+    .line 80
+    .line 81
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 82
+    .line 83
+    .line 84
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 85
+    .line 86
+    .line 87
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 88
+    .line 89
+    .line 90
+    move-result-object v1
+
+    .line 91
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 92
+    .line 93
+    .line 94
+    throw v0
+.end method
+
+.method public clientAppName(Ljava/lang/String;)Lcom/mapbox/api/directions/v5/MapboxDirections$Builder;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->clientAppName:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public eventListener(Lhh1;)Lcom/mapbox/api/directions/v5/MapboxDirections$Builder;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->eventListener:Lhh1;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public interceptor(Llq2;)Lcom/mapbox/api/directions/v5/MapboxDirections$Builder;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->interceptor:Llq2;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public networkInterceptor(Llq2;)Lcom/mapbox/api/directions/v5/MapboxDirections$Builder;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->networkInterceptor:Llq2;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public routeOptions(Lcom/mapbox/api/directions/v5/models/RouteOptions;)Lcom/mapbox/api/directions/v5/MapboxDirections$Builder;
+    .locals 1
+
+    .line 1
+    if-eqz p1, :cond_0
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->routeOptions:Lcom/mapbox/api/directions/v5/models/RouteOptions;
+
+    .line 4
+    .line 5
+    return-object p0
+
+    .line 6
+    :cond_0
+    new-instance p1, Ljava/lang/NullPointerException;
+
+    .line 7
+    .line 8
+    const-string v0, "Null routeOptions"
+
+    .line 9
+    .line 10
+    invoke-direct {p1, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    throw p1
+.end method
+
+.method public usePostMethod(Ljava/lang/Boolean;)Lcom/mapbox/api/directions/v5/MapboxDirections$Builder;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/mapbox/api/directions/v5/AutoValue_MapboxDirections$Builder;->usePostMethod:Ljava/lang/Boolean;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/vAiOpenBg" android:background="@color/blackFortyPercent" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:id="@id/imgAiOpenLoad" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/img_ai_night_load" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/imgAiOpenScan" android:background="@mipmap/img_ai_night_scan" android:layout_width="wrap_content" android:layout_height="match_parent" />
+    <TextView android:id="@id/tvOpenAiNight" android:text="@string/TIPS_Start_AI_Night" android:layout_centerInParent="true" style="@style/font_white_15" />
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/vTag" android:background="@drawable/shape_red_circle" android:layout_width="@dimen/dp_8" android:layout_height="@dimen/dp_8" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dp_13" />
+    <TextView android:id="@id/tvContent" android:paddingTop="@dimen/dp_10" android:paddingBottom="@dimen/dp_10" android:layout_marginStart="@dimen/dp_14" android:layout_marginEnd="@dimen/dp_15" android:layout_toEndOf="@id/vTag" android:paddingVertical="@dimen/dp_10" style="@style/font_white_13" />
+</RelativeLayout>

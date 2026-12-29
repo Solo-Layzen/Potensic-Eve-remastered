@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:padding="@dimen/dp_10" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+        <TextView android:textSize="@dimen/sp_12" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tvLostNum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="丢帧统计：" />
+        <TextView android:textSize="@dimen/sp_12" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tvLowMcsTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MCS=-1时间：" />
+        <TextView android:textSize="@dimen/sp_12" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tvRequestIdrFailedTimes" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="请求IDR失败次数：" />
+        <TextView android:textSize="@dimen/sp_12" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tvRevLiveViewDataTimeout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="接收超时：" />
+        <TextView android:textSize="@dimen/sp_12" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tvRevLiveViewDataTimeoutCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="接收超时次数：" />
+        <TextView android:textSize="@dimen/sp_12" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tvRevLiveViewDataTimeoutMax" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="最大超时size：" />
+        <TextView android:textSize="@dimen/sp_12" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tvRevLiveViewDataTimeoutMaxTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="最大超时耗时：" />
+        <TextView android:textSize="@dimen/sp_12" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tvRevIdrTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="接收IDR耗时：" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+        <TextView android:textSize="@dimen/sp_12" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="连续丢帧数量：" />
+        <TextView android:textSize="@dimen/sp_12" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tvContinueLostNum" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+        <Button android:textSize="@dimen/sp_12" android:textStyle="bold" android:textColor="@color/white" android:id="@id/btnSaveLiveView" android:background="@drawable/shape_blue_4" android:paddingLeft="@dimen/dp_5" android:paddingRight="@dimen/dp_5" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="开始保存LiveView" />
+        <EditText android:textSize="14.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/edtDropNum" android:background="@drawable/bg_input_drop_frame" android:layout_width="80.0dp" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="5.0dp" android:text="1" android:inputType="number" />
+        <Button android:textSize="@dimen/sp_12" android:textStyle="bold" android:textColor="@color/white" android:id="@id/btnDropFrame" android:background="@drawable/shape_blue_4" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="丢帧" />
+    </LinearLayout>
+</LinearLayout>

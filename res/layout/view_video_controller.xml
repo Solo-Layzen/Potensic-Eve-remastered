@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ipotensic.atom.views.AINightAnimView android:id="@id/aiNightAnim" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.atom.common.views.StrokeTextView android:textStyle="bold" android:gravity="center" android:id="@id/tvTof" android:padding="@dimen/dp_05" android:visibility="gone" android:layout_marginBottom="@dimen/dp_60" android:drawableBottom="@mipmap/icon_tof_ground" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" app:shadow_color="@color/black_60" app:shadow_radius="1.0" app:showShadow="true" app:stroke_width="@dimen/dp_1" style="@style/font_white_17" />
+    <com.ipotensic.atom.views.VideoMaskingView android:id="@id/videoMaskingView" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <com.ipotensic.atom.views.CrossView android:id="@id/crossView" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <com.ipotensic.atom.views.AICrossView android:id="@id/aiCrossView" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <com.ipotensic.atom.views.GestureControlView android:id="@id/gestureView" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.ipotensic.atom.views.DashedView android:id="@id/dashed_view" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+    <com.ipotensic.atom.views.SpotMeteringView android:id="@id/spot_view" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.ipotensic.atom.views.VisualEffectView android:id="@id/visualShowView" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerInParent="true" />
+    <com.ipotensic.atom.views.ApronIdentifyView android:id="@id/apronIdentifyView" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerInParent="true" />
+    <com.ipotensic.atom.views.RemoteExposureView android:id="@id/remoteExposure" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/fl_video_right_control" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_alignParentEnd="true" />
+    <FrameLayout android:id="@id/flDelayShotParam" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_70" android:layout_marginRight="@dimen/dp_110" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <View android:id="@id/viewSplash" android:background="@color/black" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

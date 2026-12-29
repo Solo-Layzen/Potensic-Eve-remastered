@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/layoutPrintInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/layoutRemoterInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp">
+            <TextView android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="遥控信息:" />
+            <TextView android:textColor="@color/white" android:id="@id/tvRemoterSnr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvRemoterLdpcError" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvRemoterLdpcNum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvRemoterGainA" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvRemoterGainB" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvRemoterTxMsc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvRemoterTxChan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvRemoterTxPower" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvRemoterLnaInnerBypass" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvRemoterLnaFemBypass" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/layoutFlightInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_toRightOf="@id/layoutRemoterInfo">
+            <TextView android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="飞机信息:" />
+            <TextView android:textColor="@color/white" android:id="@id/tvFlightSnr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvFlightLdpcError" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvFlightLdpcNum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvFlightGainA" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvFlightGainB" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvFlightTxMsc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvFlightTxChan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvFlightTxPower" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvFlightLnaInnerBypass" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvFlightLnaFemBypass" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/layoutScan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_toRightOf="@id/layoutFlightInfo">
+            <TextView android:textColor="@color/white" android:id="@id/tvScanInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="扫频信息:" />
+            <TextView android:textColor="@color/white" android:id="@id/tvScanChanNum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvScanAutoMode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvScanAcsChan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvScanWorkChan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvScanMcs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvScanThroughPut" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvRfState" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+            <TextView android:textColor="@color/white" android:id="@id/tvVideoRate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_a" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_toRightOf="@id/layoutScan">
+            <TextView android:textColor="@color/white" android:id="@id/tvChannel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="信道信息:" />
+            <TextView android:textColor="@color/white" android:id="@id/tvChannel1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="信道1： " />
+            <TextView android:textColor="@color/white" android:id="@id/tvChannel2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="信道2： " />
+            <TextView android:textColor="@color/white" android:id="@id/tvChannel3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="信道3： " />
+            <TextView android:textColor="@color/white" android:id="@id/tvChannel4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="信道4： " />
+            <TextView android:textColor="@color/white" android:id="@id/tvChannel5" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="信道5： " />
+            <TextView android:textColor="@color/white" android:id="@id/tvChannel6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="信道6： " />
+            <TextView android:textColor="@color/white" android:id="@id/tvChannel7" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="信道7： " />
+            <TextView android:textColor="@color/white" android:id="@id/tvChannel8" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="信道8： " />
+            <TextView android:textColor="@color/white" android:id="@id/tvChannel9" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="信道9： " />
+            <TextView android:textColor="@color/white" android:id="@id/tvChannel10" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="信道10： " />
+        </LinearLayout>
+    </LinearLayout>
+    <ScrollView android:id="@id/scroll_view" android:layout_width="0.0dp" android:layout_height="100.0dp" android:layout_margin="5.0dp" app:layout_constraintLeft_toRightOf="@id/layoutPrintInfo" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/tvMsg" android:background="@color/gray_999" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="100.0dp" />
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

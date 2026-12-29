@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/tvStart" android:background="@drawable/shape_blue_4" android:padding="@dimen/dp_5" android:layout_marginTop="@dimen/dp_20" android:text="相机读取航点并开始执行" android:layout_centerHorizontal="true" style="@style/font_white_16" />
+    <LinearLayout android:orientation="vertical" android:id="@id/layoutGpsQualityResult" android:paddingTop="@dimen/dp_0" android:paddingBottom="@dimen/dp_12" android:visibility="gone" android:layout_width="@dimen/warning_item_width" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_5" android:layout_below="@id/tvStart" android:layout_centerHorizontal="true" android:paddingStart="@dimen/dp_20" android:paddingEnd="@dimen/dp_20">
+        <TextView android:textColor="@color/color_FF3D3D" android:gravity="center_vertical" android:id="@id/tvGpsQuality" android:layout_width="match_parent" android:layout_height="@dimen/dp_23" android:text="GNSS质量：--" style="@style/font_white_14" />
+        <TextView android:textColor="@color/color_FF3D3D" android:gravity="center_vertical" android:id="@id/tvBdLowestAverage" android:layout_width="match_parent" android:layout_height="@dimen/dp_23" android:text="BD最低均值：****" style="@style/font_white_14" />
+        <TextView android:textColor="@color/color_FF3D3D" android:gravity="center_vertical" android:id="@id/tvBdFailedDuration" android:layout_width="match_parent" android:layout_height="@dimen/dp_23" android:text="BD失败总时长：****" style="@style/font_white_14" />
+        <TextView android:textColor="@color/color_FF3D3D" android:gravity="center_vertical" android:id="@id/tvGpLowestAverage" android:layout_width="match_parent" android:layout_height="@dimen/dp_23" android:text="GP最低均值：****" style="@style/font_white_14" />
+        <TextView android:textColor="@color/color_FF3D3D" android:gravity="center_vertical" android:id="@id/tvGpFailedDuration" android:layout_width="match_parent" android:layout_height="@dimen/dp_23" android:text="GP失败总时长：****" style="@style/font_white_14" />
+    </LinearLayout>
+</RelativeLayout>

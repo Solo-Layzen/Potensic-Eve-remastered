@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@mipmap/bg_pop_top_right" android:paddingLeft="@dimen/dp_15" android:paddingRight="@dimen/dp_15" android:paddingBottom="@dimen/dp_12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/dp_15"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/tv_return_distance_name" android:layout_marginTop="@dimen/dp_10" android:text="@string/Flight_interface_Return_to_Home_in" style="@style/font_white80_13" />
+    <TextView android:textStyle="bold" android:id="@id/tv_return_distance" android:layout_alignTop="@id/tv_return_distance_name" android:layout_marginStart="@dimen/dp_15" android:layout_toEndOf="@id/tv_return_distance_name" style="@style/font_white_14" />
+    <TextView android:id="@id/tv_force_land_name" android:layout_marginTop="@dimen/dp_8" android:text="@string/Flight_interface_Forced_landing_in" android:layout_below="@id/tv_return_distance_name" style="@style/font_white80_13" />
+    <TextView android:textStyle="bold" android:id="@id/tv_force_land" android:layout_alignTop="@id/tv_force_land_name" android:layout_marginStart="@dimen/dp_15" android:layout_toEndOf="@id/tv_force_land_name" style="@style/font_white_14" />
+    <TextView android:id="@id/tv_power_consume_name" android:layout_marginTop="@dimen/dp_8" android:text="@string/Flight_interface_Power_usage_rate" android:layout_below="@id/tv_force_land_name" style="@style/font_white80_13" />
+    <TextView android:textStyle="bold" android:id="@id/tv_power_consume" android:drawablePadding="@dimen/dp_5" android:layout_alignTop="@id/tv_power_consume_name" android:layout_marginStart="15.0dp" android:layout_toEndOf="@id/tv_power_consume_name" style="@style/font_white_14" />
+</RelativeLayout>

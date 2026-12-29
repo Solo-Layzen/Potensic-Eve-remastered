@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingRight="@dimen/dp_15" android:layout_width="match_parent" android:layout_height="@dimen/dp_40"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/imgTitleArrow" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:layout_marginLeft="@dimen/dp_5" android:src="@mipmap/icon_selected_blue" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/tvTitleName" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_15" android:lines="1" android:layout_toLeftOf="@id/imgTitleArrow" android:layout_centerVertical="true" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="@dimen/sp_10" android:autoSizeMaxTextSize="@dimen/sp_14" />
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/dp_50"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/rootWaypoint" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginRight="@dimen/dp_50">
+        <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/rvWaypoint" android:scrollbars="none" android:fadingEdge="horizontal" android:fadingEdgeLength="@dimen/dp_40" android:layout_width="wrap_content" android:layout_height="@dimen/dp_37" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    </FrameLayout>
+    <ImageView android:id="@id/ivDelete" android:padding="@dimen/dp_5" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_10" android:src="@mipmap/icon_delete" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

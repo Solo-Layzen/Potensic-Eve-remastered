@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.atom.common.views.ShadowLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" app:yc_cornerRadius="@dimen/dp_4" app:yc_shadowColor="@color/color_50D8D8D8" app:yc_shadowLimit="@dimen/dp_2"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:background="@drawable/bg_toast_round" android:paddingLeft="@dimen/dp_10" android:paddingTop="@dimen/dp_12" android:paddingRight="@dimen/dp_16" android:paddingBottom="@dimen/dp_12" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/imgIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_toast_successful" android:scaleType="center" android:layout_centerVertical="true" />
+        <TextView android:id="@id/tvTitle" android:layout_marginLeft="@dimen/dp_10" android:text="text" android:layout_toRightOf="@id/imgIcon" style="@style/font_white_15" />
+        <TextView android:id="@id/tvMessage" android:layout_marginLeft="@dimen/dp_10" android:layout_marginTop="@dimen/dp_5" android:text="text" android:layout_toRightOf="@id/imgIcon" android:layout_below="@id/tvTitle" style="@style/font_white_12" />
+    </RelativeLayout>
+</com.atom.common.views.ShadowLayout>

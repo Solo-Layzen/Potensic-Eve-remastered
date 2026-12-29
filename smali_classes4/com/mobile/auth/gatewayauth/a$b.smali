@@ -1,0 +1,274 @@
+.class Lcom/mobile/auth/gatewayauth/a$b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/mobile/auth/gatewayauth/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Ljava/lang/String;
+
+.field final synthetic b:Ljava/lang/String;
+
+.field final synthetic c:Ljava/lang/String;
+
+.field final synthetic d:Lcom/mobile/auth/gatewayauth/a;
+
+
+# direct methods
+.method public constructor <init>(Lcom/mobile/auth/gatewayauth/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/a$b;->d:Lcom/mobile/auth/gatewayauth/a;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/mobile/auth/gatewayauth/a$b;->a:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    iput-object p3, p0, Lcom/mobile/auth/gatewayauth/a$b;->b:Ljava/lang/String;
+
+    .line 6
+    .line 7
+    iput-object p4, p0, Lcom/mobile/auth/gatewayauth/a$b;->c:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 7
+
+    .line 1
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/a$b;->d:Lcom/mobile/auth/gatewayauth/a;
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/a;->e(Lcom/mobile/auth/gatewayauth/a;)Lcom/mobile/auth/s/a;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v1
+
+    .line 7
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/a;->j(Lcom/mobile/auth/gatewayauth/a;)Lcom/mobile/auth/t/c;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    iget-object v2, p0, Lcom/mobile/auth/gatewayauth/a$b;->a:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    iget-object v3, p0, Lcom/mobile/auth/gatewayauth/a$b;->b:Ljava/lang/String;
+
+    .line 14
+    .line 15
+    invoke-static {}, Lcom/mobile/auth/gatewayauth/model/UStruct;->newUStruct()Lcom/mobile/auth/gatewayauth/model/UStruct$Builder;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v4
+
+    .line 19
+    iget-object v5, p0, Lcom/mobile/auth/gatewayauth/a$b;->d:Lcom/mobile/auth/gatewayauth/a;
+
+    .line 20
+    .line 21
+    invoke-static {v5}, Lcom/mobile/auth/gatewayauth/a;->k(Lcom/mobile/auth/gatewayauth/a;)J
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-wide v5
+
+    .line 25
+    invoke-virtual {v4, v5, v6}, Lcom/mobile/auth/gatewayauth/model/UStruct$Builder;->startTime(J)Lcom/mobile/auth/gatewayauth/model/UStruct$Builder;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v4
+
+    .line 29
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-wide v5
+
+    .line 33
+    invoke-virtual {v4, v5, v6}, Lcom/mobile/auth/gatewayauth/model/UStruct$Builder;->endTime(J)Lcom/mobile/auth/gatewayauth/model/UStruct$Builder;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v4
+
+    .line 37
+    iget-object v5, p0, Lcom/mobile/auth/gatewayauth/a$b;->d:Lcom/mobile/auth/gatewayauth/a;
+
+    .line 38
+    .line 39
+    invoke-static {v5}, Lcom/mobile/auth/gatewayauth/a;->j(Lcom/mobile/auth/gatewayauth/a;)Lcom/mobile/auth/t/c;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v5
+
+    .line 43
+    invoke-virtual {v5}, Lcom/mobile/auth/t/c;->i()Ljava/lang/String;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object v5
+
+    .line 47
+    invoke-virtual {v4, v5}, Lcom/mobile/auth/gatewayauth/model/UStruct$Builder;->requestId(Ljava/lang/String;)Lcom/mobile/auth/gatewayauth/model/UStruct$Builder;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object v4
+
+    .line 51
+    iget-object v5, p0, Lcom/mobile/auth/gatewayauth/a$b;->d:Lcom/mobile/auth/gatewayauth/a;
+
+    .line 52
+    .line 53
+    invoke-static {v5}, Lcom/mobile/auth/gatewayauth/a;->a(Lcom/mobile/auth/gatewayauth/a;)Z
+
+    .line 54
+    .line 55
+    .line 56
+    move-result v5
+
+    .line 57
+    invoke-virtual {v4, v5}, Lcom/mobile/auth/gatewayauth/model/UStruct$Builder;->suspendDisMissVC(Z)Lcom/mobile/auth/gatewayauth/model/UStruct$Builder;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object v4
+
+    .line 61
+    iget-object v5, p0, Lcom/mobile/auth/gatewayauth/a$b;->d:Lcom/mobile/auth/gatewayauth/a;
+
+    .line 62
+    .line 63
+    invoke-static {v5}, Lcom/mobile/auth/gatewayauth/a;->j(Lcom/mobile/auth/gatewayauth/a;)Lcom/mobile/auth/t/c;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object v5
+
+    .line 67
+    invoke-virtual {v5}, Lcom/mobile/auth/t/c;->g()Ljava/lang/String;
+
+    .line 68
+    .line 69
+    .line 70
+    move-result-object v5
+
+    .line 71
+    invoke-virtual {v4, v5}, Lcom/mobile/auth/gatewayauth/model/UStruct$Builder;->sessionId(Ljava/lang/String;)Lcom/mobile/auth/gatewayauth/model/UStruct$Builder;
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-object v4
+
+    .line 75
+    iget-object v5, p0, Lcom/mobile/auth/gatewayauth/a$b;->d:Lcom/mobile/auth/gatewayauth/a;
+
+    .line 76
+    .line 77
+    invoke-static {v5}, Lcom/mobile/auth/gatewayauth/a;->i(Lcom/mobile/auth/gatewayauth/a;)Lcom/mobile/auth/gatewayauth/manager/compat/ResultCodeProcessor;
+
+    .line 78
+    .line 79
+    .line 80
+    move-result-object v5
+
+    .line 81
+    iget-object v6, p0, Lcom/mobile/auth/gatewayauth/a$b;->c:Ljava/lang/String;
+
+    .line 82
+    .line 83
+    invoke-interface {v5, v6}, Lcom/mobile/auth/gatewayauth/manager/compat/ResultCodeProcessor;->convertCode(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 84
+    .line 85
+    .line 86
+    move-result-object v5
+
+    .line 87
+    invoke-virtual {v4, v5}, Lcom/mobile/auth/gatewayauth/model/UStruct$Builder;->authSdkCode(Ljava/lang/String;)Lcom/mobile/auth/gatewayauth/model/UStruct$Builder;
+
+    .line 88
+    .line 89
+    .line 90
+    move-result-object v4
+
+    .line 91
+    invoke-virtual {v4}, Lcom/mobile/auth/gatewayauth/model/UStruct$Builder;->build()Lcom/mobile/auth/gatewayauth/model/UStruct;
+
+    .line 92
+    .line 93
+    .line 94
+    move-result-object v4
+
+    .line 95
+    const-string v5, ""
+
+    .line 96
+    .line 97
+    invoke-virtual {v0, v2, v3, v4, v5}, Lcom/mobile/auth/t/c;->a(Ljava/lang/String;Ljava/lang/String;Lcom/mobile/auth/gatewayauth/model/UStruct;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 98
+    .line 99
+    .line 100
+    move-result-object v0
+
+    .line 101
+    const/4 v2, 0x2
+
+    .line 102
+    invoke-virtual {v1, v0, v2}, Lcom/mobile/auth/s/a;->a(Ljava/lang/String;I)V
+
+    .line 103
+    .line 104
+    .line 105
+    return-void
+.end method

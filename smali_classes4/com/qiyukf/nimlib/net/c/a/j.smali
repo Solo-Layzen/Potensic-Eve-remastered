@@ -1,0 +1,167 @@
+.class final Lcom/qiyukf/nimlib/net/c/a/j;
+.super Lcom/qiyukf/nimlib/net/c/a/d;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/qiyukf/nimlib/net/c/c/g;
+
+
+# direct methods
+.method public constructor <init>(Lcom/qiyukf/nimlib/net/c/a/g;)V
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    const/4 v1, 0x1
+
+    .line 3
+    invoke-direct {p0, p1, v0, v1}, Lcom/qiyukf/nimlib/net/c/a/d;-><init>(Lcom/qiyukf/nimlib/net/c/a/g;ZZ)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method private h()Lcom/qiyukf/nimlib/net/c/c;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/qiyukf/nimlib/net/c/a/d;->a:Lcom/qiyukf/nimlib/net/c/a/g;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/qiyukf/nimlib/net/c/a/g;->a()Lcom/qiyukf/nimlib/net/c/a/a;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    invoke-interface {v0}, Lcom/qiyukf/nimlib/net/c/a/a;->f()Lcom/qiyukf/nimlib/net/c/c;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final a(Lcom/qiyukf/nimlib/net/c/a/c;)V
+    .locals 1
+
+    .line 3
+    iget-object v0, p0, Lcom/qiyukf/nimlib/net/c/a/d;->a:Lcom/qiyukf/nimlib/net/c/a/g;
+
+    invoke-virtual {v0}, Lcom/qiyukf/nimlib/net/c/a/g;->a()Lcom/qiyukf/nimlib/net/c/a/a;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1}, Lcom/qiyukf/nimlib/net/c/a/a;->a(Lcom/qiyukf/nimlib/net/c/a/c;)V
+
+    return-void
+.end method
+
+.method public final a(Lcom/qiyukf/nimlib/net/c/a/d;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final a(Ljava/lang/Object;Lcom/qiyukf/nimlib/net/c/a/c;)V
+    .locals 1
+
+    .line 4
+    instance-of v0, p1, Ljava/nio/ByteBuffer;
+
+    if-eqz v0, :cond_0
+
+    .line 5
+    invoke-direct {p0}, Lcom/qiyukf/nimlib/net/c/a/j;->h()Lcom/qiyukf/nimlib/net/c/c;
+
+    move-result-object v0
+
+    check-cast p1, Ljava/nio/ByteBuffer;
+
+    invoke-interface {v0, p1, p2}, Lcom/qiyukf/nimlib/net/c/c;->a(Ljava/nio/ByteBuffer;Lcom/qiyukf/nimlib/net/c/a/c;)V
+
+    return-void
+
+    .line 6
+    :cond_0
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    const-string v0, "Only ByteBuffer is supported"
+
+    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p2, p1}, Lcom/qiyukf/nimlib/net/c/a/c;->a(Ljava/lang/Throwable;)V
+
+    return-void
+.end method
+
+.method public final a(Ljava/lang/Throwable;)V
+    .locals 1
+
+    .line 7
+    iget-object v0, p0, Lcom/qiyukf/nimlib/net/c/a/d;->c:Lcom/qiyukf/nimlib/net/c/a/d;
+
+    if-eqz v0, :cond_0
+
+    .line 8
+    iget-object v0, p0, Lcom/qiyukf/nimlib/net/c/a/d;->c:Lcom/qiyukf/nimlib/net/c/a/d;
+
+    .line 9
+    invoke-virtual {v0}, Lcom/qiyukf/nimlib/net/c/a/d;->g()Lcom/qiyukf/nimlib/net/c/c/c;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    .line 10
+    iget-object v0, p0, Lcom/qiyukf/nimlib/net/c/a/d;->c:Lcom/qiyukf/nimlib/net/c/a/d;
+
+    .line 11
+    invoke-virtual {v0}, Lcom/qiyukf/nimlib/net/c/a/d;->g()Lcom/qiyukf/nimlib/net/c/c/c;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1}, Lcom/qiyukf/nimlib/net/c/c/c;->a(Ljava/lang/Throwable;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final a(Ljava/net/SocketAddress;)Z
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    .line 2
+    invoke-direct {p0}, Lcom/qiyukf/nimlib/net/c/a/j;->h()Lcom/qiyukf/nimlib/net/c/c;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1}, Lcom/qiyukf/nimlib/net/c/c;->a(Ljava/net/SocketAddress;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final g()Lcom/qiyukf/nimlib/net/c/c/c;
+    .locals 0
+
+    return-object p0
+.end method

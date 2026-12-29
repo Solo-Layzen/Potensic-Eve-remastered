@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/shape_black_12_permission" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/tvTitle" android:layout_marginTop="@dimen/dp_20" android:text="@string/Gallery_Express_Connection_failure_title" android:layout_centerHorizontal="true" style="@style/font_white_bold_17" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_10" android:layout_above="@id/llBottom" android:layout_below="@id/tvTitle">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/ivPlaceHolder" android:layout_width="140.0dp" android:layout_height="@dimen/dp_140" android:src="@mipmap/icon_fail_tip" android:layout_centerHorizontal="true" />
+            <TextView android:textColor="@color/color_f1f8ff" android:gravity="center" android:id="@id/tvTips" android:layout_width="match_parent" android:layout_marginLeft="@dimen/dp_30" android:layout_marginTop="@dimen/dp_2" android:layout_marginRight="@dimen/dp_30" android:text="@string/Popup_connection_failure_of_SmartTransfer_tip" android:layout_below="@id/ivPlaceHolder" android:layout_centerHorizontal="true" android:layout_marginHorizontal="@dimen/dp_30" style="@style/font_white_bold_14" />
+            <TextView android:textStyle="bold" android:id="@id/tvErrorCode" android:paddingBottom="@dimen/dp_10" android:layout_marginTop="@dimen/dp_10" android:text="@string/txt_error_code" android:layout_below="@id/tvTips" android:layout_centerHorizontal="true" style="@style/font_disconnect_13" />
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:orientation="horizontal" android:id="@id/llBottom" android:background="@drawable/shape_747480_12_bottom" android:layout_width="match_parent" android:layout_height="@dimen/dp_44" android:layout_alignParentBottom="true">
+        <TextView android:gravity="center" android:id="@id/tvLeft" android:visibility="visible" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/Button_Exit" android:layout_weight="1.0" style="@style/font_white_gray_17" />
+        <View android:id="@id/divider" android:visibility="visible" style="@style/line_divider" />
+        <TextView android:textStyle="bold" android:gravity="center" android:id="@id/tvRight" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/Button_Contact_customer_support" android:layout_weight="1.0" style="@style/font_blue_17" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/shape_window_bg_9" android:layout_width="465.0dp" android:layout_height="@dimen/dp_275"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/gifView" android:layout_width="@dimen/dp_200" android:layout_height="@dimen/dp_130" android:layout_centerHorizontal="true" />
+    <TextView android:id="@id/tvTitle" android:layout_marginLeft="@dimen/dp_20" android:text="@string/Flight_interface_one_key_take_off_check_the_battery_installation_title" android:layout_below="@id/gifView" style="@style/font_white_bold_14" />
+    <TextView android:layout_marginLeft="@dimen/dp_20" android:layout_marginTop="@dimen/dp_6" android:layout_marginRight="@dimen/dp_20" android:text="@string/Flight_interface_one_key_take_off_check_the_battery_installation_tips" android:layout_below="@id/tvTitle" android:layout_marginHorizontal="@dimen/dp_20" style="@style/font_small_title_12" />
+    <ImageView android:id="@id/ivClose" android:padding="@dimen/dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_dialog_close" android:layout_alignParentRight="true" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/dp_32" android:layout_marginBottom="@dimen/dp_20" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <TextView android:gravity="center" android:id="@id/tvWaringNoLonger" android:background="@drawable/shape_common_selection_btn_bg" android:layout_width="@dimen/dp_150" android:layout_height="match_parent" android:layout_marginRight="@dimen/dp_10" android:text="@string/Button_Dont_show_again" style="@style/font_white_bold_14" />
+        <TextView android:gravity="center" android:id="@id/tvFinish" android:background="@drawable/selector_next_button" android:layout_width="@dimen/dp_150" android:layout_height="match_parent" android:text="@string/Button_I_know" style="@style/font_white_bold_14" />
+    </LinearLayout>
+</RelativeLayout>

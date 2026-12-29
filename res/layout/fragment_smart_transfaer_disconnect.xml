@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/bg_toast_round_90" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" android:paddingStart="@dimen/dp_10"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/tvTips" android:layout_marginTop="@dimen/dp_7" android:layout_marginBottom="@dimen/dp_7" android:text="@string/Friendly_tips_Connection_failed__View_troubleshooting" android:layout_marginVertical="@dimen/dp_7" style="@style/font_white_15" />
+    <TextView android:textColor="@color/color_007AFF" android:id="@id/tvTips2" android:layout_marginTop="@dimen/dp_7" android:layout_marginBottom="@dimen/dp_7" android:text="@string/Button_View_troubleshooting" android:layout_toRightOf="@id/tvTips" android:layout_marginEnd="@dimen/dp_6" android:layout_marginVertical="@dimen/dp_7" style="@style/font_blue_15" />
+    <TextView android:textSize="@dimen/sp_15" android:textColor="@color/white_70" android:id="@id/tvCountDown" android:layout_marginTop="@dimen/dp_7" android:layout_marginBottom="@dimen/dp_7" android:layout_centerVertical="true" android:layout_toEndOf="@id/tvTips2" android:layout_marginVertical="@dimen/dp_7" style="@style/font_base" />
+    <ImageView android:id="@id/ivClose" android:paddingTop="@dimen/dp_5" android:paddingBottom="@dimen/dp_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_dialog_close" android:layout_centerVertical="true" android:paddingStart="@dimen/dp_8" android:paddingEnd="@dimen/dp_10" android:layout_toEndOf="@id/tvCountDown" android:paddingVertical="@dimen/dp_5" />
+</RelativeLayout>

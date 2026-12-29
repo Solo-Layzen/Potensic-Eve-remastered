@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/bg_toast_round_12" android:layout_width="@dimen/dp_220" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ivClose" android:padding="@dimen/dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_close_white" android:layout_alignParentRight="true" />
+    <ImageView android:id="@id/ivResult" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_30" android:src="@mipmap/icon_write_rid_success" android:layout_centerHorizontal="true" />
+    <TextView android:id="@id/tvResult" android:layout_marginLeft="@dimen/dp_10" android:layout_marginTop="@dimen/dp_20" android:layout_marginRight="@dimen/dp_10" android:text="@string/Toast_Writing_succeeded" android:layout_below="@id/ivResult" android:layout_centerHorizontal="true" android:layout_marginHorizontal="@dimen/dp_10" style="@style/font_white_14" />
+    <TextView android:id="@id/tvCountDown" android:layout_marginTop="@dimen/dp_0" android:layout_marginBottom="@dimen/dp_30" android:layout_below="@id/tvResult" android:layout_centerHorizontal="true" style="@style/font_white_14" />
+</RelativeLayout>

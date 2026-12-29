@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/dp_46"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.atom.common.views.scrollpicker.PickerRecyclerView android:orientation="horizontal" android:id="@id/rvAction" android:visibility="gone" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="@dimen/dp_42" android:overScrollMode="never" app:edge_position="left|right" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:recycler_orientation="horizontal" />
+    <com.ipotensic.atom.views.commonview.CommonSeekbarView android:id="@id/csbSpeed" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" app:maxText="10m/s" app:minText="0.5m/s" />
+    <RelativeLayout android:id="@id/rlHeight" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_vertical" android:id="@id/llHeight" android:background="@drawable/shape_gray_speed" android:layout_width="@dimen/dp_105" android:layout_height="@dimen/dp_30" android:layout_marginLeft="@dimen/dp_6" android:layout_centerVertical="true">
+            <TextView android:textColor="@color/color_2AFF7B" android:gravity="center" android:id="@id/tvHeight" android:layout_marginLeft="@dimen/dp_4" android:text="@string/Waypoint_Custom" android:maxLines="1" android:layout_weight="1.0" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="@dimen/sp_8" android:autoSizeMaxTextSize="@dimen/dp_12" style="@style/font_white_12" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_4" android:src="@mipmap/icons_arrow_down_20" />
+        </LinearLayout>
+        <com.ipotensic.atom.views.commonview.CommonSeekbarView android:id="@id/csbHeight" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/llHeight" android:layout_centerVertical="true" app:maxText="120m" app:minText="10m" />
+        <TextView android:gravity="center" android:id="@id/tvDefine" android:layout_width="match_parent" android:text="@string/Waypoint_Waypoint_Altitude_tips" android:layout_toRightOf="@id/llHeight" android:layout_centerVertical="true" style="@style/font_small_title_13" />
+    </RelativeLayout>
+</RelativeLayout>

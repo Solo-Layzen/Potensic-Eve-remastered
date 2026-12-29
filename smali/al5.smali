@@ -1,0 +1,203 @@
+.class public final Lal5;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public a:Landroid/widget/OverScroller;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Landroid/view/animation/Interpolator;)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    if-eqz p2, :cond_0
+
+    .line 5
+    .line 6
+    new-instance v0, Landroid/widget/OverScroller;
+
+    .line 7
+    .line 8
+    invoke-direct {v0, p1, p2}, Landroid/widget/OverScroller;-><init>(Landroid/content/Context;Landroid/view/animation/Interpolator;)V
+
+    .line 9
+    .line 10
+    .line 11
+    goto :goto_0
+
+    .line 12
+    :cond_0
+    new-instance v0, Landroid/widget/OverScroller;
+
+    .line 13
+    .line 14
+    invoke-direct {v0, p1}, Landroid/widget/OverScroller;-><init>(Landroid/content/Context;)V
+
+    .line 15
+    .line 16
+    .line 17
+    :goto_0
+    iput-object v0, p0, Lal5;->a:Landroid/widget/OverScroller;
+
+    .line 18
+    .line 19
+    return-void
+.end method
+
+.method public static c(Landroid/content/Context;)Lal5;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-static {p0, v0}, Lal5;->d(Landroid/content/Context;Landroid/view/animation/Interpolator;)Lal5;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object p0
+
+    .line 6
+    return-object p0
+.end method
+
+.method public static d(Landroid/content/Context;Landroid/view/animation/Interpolator;)Lal5;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lal5;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0, p1}, Lal5;-><init>(Landroid/content/Context;Landroid/view/animation/Interpolator;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public a()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lal5;->a:Landroid/widget/OverScroller;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/widget/OverScroller;->abortAnimation()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public b()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lal5;->a:Landroid/widget/OverScroller;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/widget/OverScroller;->computeScrollOffset()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public e(IIIIIIII)V
+    .locals 9
+
+    .line 1
+    iget-object v0, p0, Lal5;->a:Landroid/widget/OverScroller;
+
+    .line 2
+    .line 3
+    move v1, p1
+
+    .line 4
+    move v2, p2
+
+    .line 5
+    move v3, p3
+
+    .line 6
+    move v4, p4
+
+    .line 7
+    move v5, p5
+
+    .line 8
+    move v6, p6
+
+    .line 9
+    move/from16 v7, p7
+
+    .line 10
+    .line 11
+    move/from16 v8, p8
+
+    .line 12
+    .line 13
+    invoke-virtual/range {v0 .. v8}, Landroid/widget/OverScroller;->fling(IIIIIIII)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
+.end method
+
+.method public f()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lal5;->a:Landroid/widget/OverScroller;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/widget/OverScroller;->getCurrX()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public g()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lal5;->a:Landroid/widget/OverScroller;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/widget/OverScroller;->getCurrY()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method

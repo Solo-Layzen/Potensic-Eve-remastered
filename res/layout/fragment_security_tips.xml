@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/rlFlyTips" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.atom.common.views.AtMostScrollView android:layout_width="match_parent" android:layout_height="wrap_content" app:maxHeight="@dimen/dp_60">
+        <com.atom.common.views.StrokeTextView android:textStyle="bold" android:ellipsize="end" android:id="@id/tvFlyTipContent" app:shadow_color="@color/black_60" app:shadow_radius="2.0" app:showShadow="true" app:stroke_width="@dimen/dp_1" style="@style/font_white_14" />
+    </com.atom.common.views.AtMostScrollView>
+</FrameLayout>

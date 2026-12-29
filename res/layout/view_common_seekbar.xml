@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/dp_24"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:gravity="center" android:id="@id/tvMin" android:layout_width="@dimen/dp_42" android:layout_height="@dimen/dp_24" android:layout_toRightOf="@id/flSpeed" android:layout_centerVertical="true" style="@style/font_c4c4c4_10" />
+    <com.ipotensic.atom.views.commonview.CustomSeekbar android:id="@id/seekbar" android:layout_width="0.0dp" android:layout_height="@dimen/dp_25" android:maxHeight="@dimen/dp_4" android:progressDrawable="@drawable/seekbar_style_green" android:minHeight="@dimen/dp_4" android:thumb="@drawable/selector_thumb_bar" android:thumbOffset="@dimen/dp_0" android:layout_weight="1.0" android:paddingStart="@dimen/dp_5" android:paddingEnd="@dimen/dp_0" android:splitTrack="false" />
+    <TextView android:gravity="center" android:id="@id/tvMax" android:layout_width="@dimen/dp_54" android:layout_height="@dimen/dp_24" style="@style/font_c4c4c4_10" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="left|center" android:orientation="vertical" android:paddingLeft="20.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/tvCurrentPkgSize" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="当前包size:" style="@style/font_white_15" />
+    <TextView android:id="@id/tvPkgRate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="码率:" style="@style/font_white_15" />
+    <TextView android:id="@id/tvTotalPkgSize" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="总包size:" style="@style/font_white_15" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ivExposureLock" android:layout_width="wrap_content" android:layout_height="@dimen/dp_126" android:src="@mipmap/icon_remote_exposure_lock" android:layout_centerInParent="true" />
+    <com.atom.common.views.StrokeOuterShadowTextView android:textStyle="bold" android:id="@id/tvExposureLock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_7" android:text="@string/Auto_Exposure_Lock" android:layout_below="@id/ivExposureLock" android:layout_centerHorizontal="true" style="@style/font_white_13" />
+</RelativeLayout>

@@ -1,0 +1,93 @@
+.class public final Lcom/logan/gallery/adapter/holder/PhotoViewHolder;
+.super Landroidx/recyclerview/widget/RecyclerView$c0;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0005\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0003\u001a\u00020\u0002\u00a2\u0006\u0004\u0008\u0004\u0010\u0005R\u0017\u0010\u0007\u001a\u00020\u00068\u0006\u00a2\u0006\u000c\n\u0004\u0008\u0007\u0010\u0008\u001a\u0004\u0008\t\u0010\n\u00a8\u0006\u000b"
+    }
+    d2 = {
+        "Lcom/logan/gallery/adapter/holder/PhotoViewHolder;",
+        "Landroidx/recyclerview/widget/RecyclerView$c0;",
+        "Landroid/view/View;",
+        "view",
+        "<init>",
+        "(Landroid/view/View;)V",
+        "Lcom/logan/gallery/databinding/ItemPhotoPagerRemotePreviewBinding;",
+        "mBind",
+        "Lcom/logan/gallery/databinding/ItemPhotoPagerRemotePreviewBinding;",
+        "getMBind",
+        "()Lcom/logan/gallery/databinding/ItemPhotoPagerRemotePreviewBinding;",
+        "gallery_standardRelease"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field private final mBind:Lcom/logan/gallery/databinding/ItemPhotoPagerRemotePreviewBinding;
+
+
+# direct methods
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "view"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lzq2;->i(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-direct {p0, p1}, Landroidx/recyclerview/widget/RecyclerView$c0;-><init>(Landroid/view/View;)V
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-static {p1}, Lcom/logan/gallery/databinding/ItemPhotoPagerRemotePreviewBinding;->bind(Landroid/view/View;)Lcom/logan/gallery/databinding/ItemPhotoPagerRemotePreviewBinding;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    const-string v0, "bind(...)"
+
+    .line 14
+    .line 15
+    invoke-static {p1, v0}, Lzq2;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 16
+    .line 17
+    .line 18
+    iput-object p1, p0, Lcom/logan/gallery/adapter/holder/PhotoViewHolder;->mBind:Lcom/logan/gallery/databinding/ItemPhotoPagerRemotePreviewBinding;
+
+    .line 19
+    .line 20
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getMBind()Lcom/logan/gallery/databinding/ItemPhotoPagerRemotePreviewBinding;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/logan/gallery/adapter/holder/PhotoViewHolder;->mBind:Lcom/logan/gallery/databinding/ItemPhotoPagerRemotePreviewBinding;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/shape_black_2a_4" android:layout_width="@dimen/dp_300" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/tvAmerica" android:paddingLeft="@dimen/dp_20" android:paddingRight="@dimen/dp_20" android:layout_width="match_parent" android:layout_height="@dimen/dp_40" android:drawableRight="@mipmap/icon_selected_blue" style="@style/font_c4c4c4_14" />
+    <TextView android:id="@id/tvEurope" android:paddingLeft="@dimen/dp_20" android:paddingRight="@dimen/dp_20" android:layout_width="match_parent" android:layout_height="@dimen/dp_40" android:drawableRight="@mipmap/icon_selected_blue" style="@style/font_c4c4c4_14" />
+    <TextView android:id="@id/tvJapan" android:paddingLeft="@dimen/dp_20" android:paddingRight="@dimen/dp_20" android:layout_width="match_parent" android:layout_height="@dimen/dp_40" android:drawableRight="@mipmap/icon_selected_blue" style="@style/font_c4c4c4_14" />
+</LinearLayout>

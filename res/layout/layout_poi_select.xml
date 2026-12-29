@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ivPoint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_poi_select" android:layout_centerHorizontal="true" />
+    <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/tvIndex" android:paddingRight="@dimen/dp_2" android:layout_width="@dimen/dp_17" android:layout_marginTop="@dimen/dp_5" android:text="159" android:lines="1" android:layout_centerHorizontal="true" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="@dimen/sp_7" android:autoSizeMaxTextSize="@dimen/sp_10" style="@style/font_white_bold_13" />
+    <LinearLayout android:orientation="vertical" android:id="@id/llBottom" android:background="@drawable/shape_black_40_2" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:layout_below="@id/ivPoint">
+        <TextView android:textSize="@dimen/sp_9" android:id="@id/tvHeightBottom" android:paddingLeft="@dimen/dp_4" android:paddingRight="@dimen/dp_4" android:layout_height="@dimen/dp_13" android:drawableLeft="@mipmap/icon_waypoint_height" android:drawablePadding="@dimen/dp_1" android:paddingHorizontal="@dimen/dp_4" style="@style/font_white_10" />
+        <TextView android:textSize="@dimen/sp_9" android:id="@id/tvHeightBottomAlt" android:paddingLeft="@dimen/dp_4" android:paddingRight="@dimen/dp_4" android:visibility="visible" android:layout_height="@dimen/dp_13" android:layout_marginTop="@dimen/dp_2" android:drawableLeft="@mipmap/icon_waypoint_alt" android:drawablePadding="@dimen/dp_1" android:paddingHorizontal="@dimen/dp_4" style="@style/font_white_10" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/ivStyle4" android:padding="@dimen/dp_3" android:layout_width="@dimen/dp_106" android:layout_height="@dimen/dp_48"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.atom.common.views.ShadowLayout android:id="@id/slStyle4UserAvatar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" app:yc_cornerRadius="@dimen/dp_20" app:yc_shadowColor="@color/upgrade_dialog_bg" app:yc_shadowLimit="@dimen/dp_1">
+        <de.hdodenhof.circleimageview.CircleImageView android:id="@id/ivStyle4UserAvatar" android:layout_width="@dimen/dp_20" android:layout_height="@dimen/dp_20" android:src="@mipmap/ic_default_avatar" />
+    </com.atom.common.views.ShadowLayout>
+    <ImageView android:id="@id/ivStyle4Model" android:layout_width="wrap_content" android:layout_height="@dimen/dp_20" android:layout_marginTop="@dimen/dp_3" android:src="@drawable/svg_potensic_atom3" android:layout_below="@id/slStyle4UserAvatar" android:layout_centerHorizontal="true" />
+</RelativeLayout>

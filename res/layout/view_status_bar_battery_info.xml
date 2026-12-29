@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="@dimen/status_battery_width" android:layout_height="@dimen/dp_24"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.atom.common.views.StrokeTextView android:gravity="center" android:id="@id/tv_electric_quantity" android:minWidth="@dimen/dp_36" android:text="@string/n_a" android:layout_marginStart="@dimen/dp_2" app:showShadow="false" app:stroke_width="@dimen/dp_05" app:text_type="din" style="@style/font_disconnect_14" />
+    <com.atom.common.views.StrokeTextView android:gravity="center" android:id="@id/tv_fly_time" android:minWidth="@dimen/dp_35" android:text="@string/n_a" app:showShadow="false" app:stroke_width="@dimen/dp_05" app:text_type="din" style="@style/font_disconnect_14" />
+    <ImageView android:id="@id/iv_power_consume" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_consume_power_weak" />
+</LinearLayout>

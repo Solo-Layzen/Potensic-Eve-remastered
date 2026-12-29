@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:id="@id/textView" android:minWidth="@dimen/dp_30" android:minHeight="@dimen/dp_30" android:maxLines="1" style="@style/font_white_bold_12" />
+    <androidx.appcompat.widget.AppCompatEditText android:ellipsize="none" android:id="@id/editText" android:background="@null" android:visibility="gone" android:minWidth="@dimen/dp_30" android:minHeight="@dimen/dp_30" android:cursorVisible="true" android:maxLines="1" android:lines="1" android:scrollHorizontally="true" android:singleLine="true" android:imeOptions="actionDone|flagNoFullscreen|flagNoExtractUi" style="@style/font_white_bold_12" />
+</RelativeLayout>

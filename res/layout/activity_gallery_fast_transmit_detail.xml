@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/setting_item_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.atom.common.views.CommonTitleView android:id="@id/commonTitle" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" app:left_visibility="visible" app:right_opt_visibility="gone" app:right_visibility="gone" app:tvTitle="@string/Album_Gallery_Express" />
+    <TextView android:textStyle="bold" android:id="@id/tvSolution" android:layout_height="@dimen/dp_48" android:layout_marginRight="@dimen/dp_40" android:text="@string/Button_Failed_to_connect" android:layout_alignParentRight="true" style="@style/font_blue_15" />
+    <ImageView android:id="@id/ivLink" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_20" android:src="@mipmap/icon_fast_transmit_link" android:layout_below="@id/commonTitle" android:layout_centerHorizontal="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/llContent" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_40" android:layout_marginTop="@dimen/dp_50" android:layout_marginRight="@dimen/dp_40" android:layout_marginBottom="@dimen/dp_50" android:layout_below="@id/ivLink" android:layout_marginHorizontal="@dimen/dp_40">
+        <RelativeLayout android:background="@drawable/shape_black_17_4" android:paddingLeft="@dimen/dp_15" android:paddingTop="@dimen/dp_15" android:paddingBottom="@dimen/dp_20" android:layout_width="@dimen/dp_0" android:layout_height="match_parent" android:layout_marginRight="@dimen/dp_22" android:layout_weight="1.0">
+            <TextView android:id="@id/tvInfoTitle" android:text="@string/Gallery_Express_Details_title" style="@style/font_white_bold_15" />
+            <androidx.core.widget.NestedScrollView android:scrollbarSize="@dimen/dp_4" android:scrollbarThumbVertical="@drawable/shape_scrollbar" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_12" android:layout_below="@id/tvInfoTitle" android:requiresFadingEdge="horizontal">
+                <RelativeLayout android:paddingRight="@dimen/dp_20" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:id="@id/tvInfoNum1" android:text="1、" style="@style/font_white_12" />
+                    <TextView android:id="@id/tvInfoStep1" android:text="@string/Gallery_Express_Details_tips1" android:layout_toRightOf="@id/tvInfoNum1" style="@style/font_white_12" />
+                    <TextView android:id="@id/tvInfoNum2" android:layout_marginTop="@dimen/dp_3" android:text="2、" android:layout_below="@id/tvInfoStep1" style="@style/font_white_12" />
+                    <TextView android:id="@id/tvInfoStep2" android:text="@string/Gallery_Express_Details_tips2" android:layout_toRightOf="@id/tvInfoNum1" android:layout_alignTop="@id/tvInfoNum2" style="@style/font_white_12" />
+                    <TextView android:id="@id/tvInfoNum3" android:layout_marginTop="@dimen/dp_3" android:text="3、" android:layout_below="@id/tvInfoStep2" style="@style/font_white_12" />
+                    <TextView android:id="@id/tvInfoStep3" android:text="@string/Gallery_Express_Details_tips3" android:layout_toRightOf="@id/tvInfoNum1" android:layout_alignTop="@id/tvInfoNum3" style="@style/font_white_12" />
+                    <TextView android:id="@id/tvInfoNum4" android:layout_marginTop="@dimen/dp_3" android:text="4、" android:layout_below="@id/tvInfoStep3" style="@style/font_white_12" />
+                    <TextView android:id="@id/tvInfoStep4" android:text="@string/Gallery_Express_Details_tips4" android:layout_toRightOf="@id/tvInfoNum1" android:layout_alignTop="@id/tvInfoNum4" style="@style/font_white_12" />
+                    <TextView android:id="@id/tvInfoNum5" android:layout_marginTop="@dimen/dp_3" android:text="5、" android:layout_below="@id/tvInfoStep4" style="@style/font_white_12" />
+                    <TextView android:id="@id/tvInfoStep5" android:text="@string/Gallery_Express_Details_tips5" android:layout_toRightOf="@id/tvInfoNum1" android:layout_alignTop="@id/tvInfoNum5" style="@style/font_white_12" />
+                </RelativeLayout>
+            </androidx.core.widget.NestedScrollView>
+        </RelativeLayout>
+        <RelativeLayout android:background="@drawable/shape_black_17_4" android:paddingLeft="@dimen/dp_15" android:paddingTop="@dimen/dp_15" android:paddingBottom="@dimen/dp_20" android:layout_width="@dimen/dp_0" android:layout_height="match_parent" android:layout_weight="1.0">
+            <TextView android:id="@id/tvOperateInfoTitle" android:text="@string/Gallery_Express_Operational_Guidelines_title" style="@style/font_white_bold_15" />
+            <androidx.core.widget.NestedScrollView android:scrollbarSize="@dimen/dp_4" android:scrollbarThumbVertical="@drawable/shape_scrollbar" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_12" android:layout_below="@id/tvOperateInfoTitle" android:requiresFadingEdge="horizontal">
+                <RelativeLayout android:paddingRight="@dimen/dp_20" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:id="@id/tvOperateNum1" android:text="1、" style="@style/font_white_12" />
+                    <TextView android:id="@id/tvOperateStep1" android:text="@string/Gallery_Express_Operational_Guidelines_tip1" android:layout_toRightOf="@id/tvOperateNum1" style="@style/font_white_12" />
+                    <TextView android:id="@id/tvOperateNum2" android:layout_marginTop="@dimen/dp_3" android:text="2、" android:layout_below="@id/tvOperateStep1" style="@style/font_white_12" />
+                    <TextView android:id="@id/tvOperateStep2" android:text="@string/Gallery_Express_Operational_Guidelines_tip2" android:layout_toRightOf="@id/tvOperateNum1" android:layout_alignTop="@id/tvOperateNum2" style="@style/font_white_12" />
+                    <LinearLayout android:orientation="horizontal" android:id="@id/llStep3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_0" android:layout_below="@id/tvOperateStep2">
+                        <TextView android:id="@id/tvOperateNum3" android:text="3、" style="@style/font_white_12" />
+                        <TextView android:id="@id/tvOperateStep3" android:text="@string/Gallery_Express_Operational_Guidelines_tip3_1" style="@style/font_white_12" />
+                    </LinearLayout>
+                    <TextView android:id="@id/tvOperateNum4" android:layout_marginTop="@dimen/dp_3" android:text="4、" android:layout_below="@id/llStep3" style="@style/font_white_12" />
+                    <TextView android:id="@id/tvOperateStep4" android:text="@string/Gallery_Express_Operational_Guidelines_tip4" android:layout_toRightOf="@id/tvOperateNum1" android:layout_alignTop="@id/tvOperateNum4" style="@style/font_white_12" />
+                </RelativeLayout>
+            </androidx.core.widget.NestedScrollView>
+        </RelativeLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@id/flRcInfo" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/commonTitle" />
+    <com.atom.common.views.blur.BlurView android:id="@id/blurView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:blurOverlayColor="@color/black_50" />
+    <ImageView android:id="@id/ivQrCode" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/website_qr_code" android:layout_centerInParent="true" />
+    <TextView android:id="@id/tvTips" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_30" android:text="@string/PTD1_TIPS_Scan_the_QR_code_to_download_the_Potensic_Eve_App" android:layout_below="@id/ivQrCode" android:layout_centerHorizontal="true" style="@style/font_white_14" />
+</RelativeLayout>

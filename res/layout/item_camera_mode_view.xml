@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/imgCameraMode" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_centerHorizontal="true" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/sp_10" android:textColor="@color/selector_camera_mode_text_color" android:gravity="center" android:id="@id/tvCameraMode" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_2" android:layout_marginTop="@dimen/dp_2" android:layout_marginRight="@dimen/dp_2" android:lines="1" android:layout_below="@id/imgCameraMode" android:layout_centerHorizontal="true" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="@dimen/sp_6" android:autoSizeMaxTextSize="@dimen/sp_10" />
+</RelativeLayout>

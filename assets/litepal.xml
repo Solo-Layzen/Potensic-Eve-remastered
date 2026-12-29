@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<litepal>
+
+    <!--数据库名-->
+    <dbname value="map"/>
+
+    <!--版本名-->
+    <version value="32"/>
+
+    <!--实体类包名-->
+    <list>
+        <mapping class="com.ipotensic.database.entity.Test" />
+        <mapping class="com.ipotensic.database.entity.LocalFileItem" />
+        <mapping class="com.ipotensic.atom.flyreplay.bean.FlightItemHeader" />
+        <mapping class="com.ipotensic.atom.model.report.FlyInfoItem" />
+        <mapping class="com.ipotensic.atom.model.waypoint.WaypointTaskItem" />
+        <mapping class="com.logan.uom.bean.UomUploadBody"/>
+        <mapping class="com.logan.uom2.bean.UomUploadBody2"/>
+        <mapping class="com.logan.uom.bean.SqUploadBody"/>
+        <mapping class="com.logan.uom.bean.UomRecord"/>
+    </list>
+
+</litepal>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/tv_index" android:text="1" android:layout_marginStart="@dimen/dp_10" style="@style/font_white_13" />
+    <TextView android:id="@id/tv_content" android:text="aaa14676687687" android:layout_marginStart="@dimen/dp_10" android:layout_toEndOf="@id/tv_index" style="@style/font_white_13" />
+</RelativeLayout>

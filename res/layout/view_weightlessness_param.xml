@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.atom.common.views.percentlayout.PercentRelativeLayout android:orientation="vertical" android:background="@drawable/shape_window_bg_9" android:layout_width="@dimen/dp_55" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/rootAiBackParams" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_heightPercent="32.000004%" app:layout_widthPercent="100.0%">
+        <ImageView android:id="@id/optAiBackParams" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_ai_back_param" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rootAiDirectionParams" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_below="@id/rootAiBackParams" app:layout_heightPercent="32.000004%" app:layout_widthPercent="100.0%">
+        <ImageView android:id="@id/optAiDirectionParams" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_ai_direction_param" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_gravity="center" android:id="@id/rootConstantSpeed" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_below="@id/rootAiDirectionParams" app:layout_heightPercent="36.0%" app:layout_widthPercent="100.0%">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/optConstantSpeed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_15" android:layout_centerInParent="true">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_surround_clockwise" />
+            <TextView android:textSize="@dimen/sp_10" android:textColor="@color/color_2AFF7B" android:id="@id/tvConstantSpeed" android:paddingTop="@dimen/dp_1" android:paddingBottom="@dimen/dp_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1m/s" android:paddingVertical="@dimen/dp_1" />
+        </LinearLayout>
+        <ImageView android:id="@id/imgParamsMode" android:background="@drawable/shape_camera_select_circle" android:padding="@dimen/dp_8" android:visibility="invisible" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_40" android:layout_marginTop="@dimen/dp_m_6" android:src="@mipmap/icon_surround_clockwise" android:layout_alignTop="@id/optConstantSpeed" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <com.atom.common.views.scrollpicker.PickerRecyclerView android:id="@id/constantSpeedParam" android:visibility="invisible" android:scrollbars="none" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="0.0dp" android:overScrollMode="never" app:edge_position="top|bottom" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_heightPercent="66.0%" app:layout_marginTopPercentY="29.999996%" app:layout_widthPercent="100.0%" app:recycler_orientation="vertical" />
+</com.atom.common.views.percentlayout.PercentRelativeLayout>

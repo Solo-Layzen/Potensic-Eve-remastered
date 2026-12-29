@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="@dimen/dp_35" android:layout_height="@dimen/dp_35"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBox android:gravity="center" android:id="@id/tvHead" android:background="@drawable/selector_interest_point" android:checked="true" android:button="@null" style="@style/font_white_16" />
+</FrameLayout>

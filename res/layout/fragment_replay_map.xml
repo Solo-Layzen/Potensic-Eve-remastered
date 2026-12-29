@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_map" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/flMap" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:id="@id/llButton" android:background="@drawable/shape_black40_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_85" android:layout_marginRight="@dimen/dp_25" android:layout_alignParentRight="true">
+        <ImageView android:id="@id/iv_map_type" android:paddingLeft="@dimen/dp_12" android:paddingTop="@dimen/dp_10" android:paddingRight="@dimen/dp_12" android:paddingBottom="@dimen/dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_map_maptype" android:paddingHorizontal="@dimen/dp_12" android:paddingVertical="@dimen/dp_10" />
+        <View android:layout_gravity="center_vertical" android:background="@color/white_40" android:layout_width="@dimen/dp_1" android:layout_height="@dimen/dp_19" style="@style/line_divider" />
+        <ImageView android:id="@id/iv_map_position" android:paddingLeft="@dimen/dp_12" android:paddingTop="@dimen/dp_10" android:paddingRight="@dimen/dp_12" android:paddingBottom="@dimen/dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_map_location" android:paddingHorizontal="@dimen/dp_12" android:paddingVertical="@dimen/dp_10" />
+    </LinearLayout>
+    <include android:id="@id/view_map_position" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_4" android:layout_below="@id/llButton" android:layout_alignRight="@id/llButton" layout="@layout/view_map_position" />
+    <include android:id="@id/view_map_type" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_4" android:layout_marginRight="@dimen/dp_45" android:layout_below="@id/llButton" android:layout_alignRight="@id/llButton" layout="@layout/view_map_type" />
+</RelativeLayout>

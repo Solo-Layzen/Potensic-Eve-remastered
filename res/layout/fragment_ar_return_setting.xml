@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black" android:paddingLeft="@dimen/dp_15" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:bind="http://schemas.android.com/apk/res-auto" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.atom.common.views.CommonTitleView android:id="@id/view_title" android:background="@drawable/shape_setting_title_bg" android:layout_width="match_parent" android:layout_height="wrap_content" app:left_visibility="visible" app:right_opt_visibility="gone" app:right_visibility="visible" app:tvTitle="@string/AR_RTH_Settings" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_48">
+        <RelativeLayout android:background="@drawable/bg_setting_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_15">
+            <com.ipotensic.atom.views.commonview.CommonSwitchView android:id="@id/csvArShowHome" android:layout_width="match_parent" android:layout_height="wrap_content" app:lineShow="true" app:switchTitle="@string/Show_AR_Home_Point_title" app:tvContent="@string/Show_AR_Home_Point_tips" />
+            <View android:id="@id/line1" android:layout_below="@id/csvArShowHome" android:layout_marginStart="@dimen/dp_25" style="@style/line_horizontal" />
+            <com.ipotensic.atom.views.commonview.CommonSwitchView android:id="@id/csvArShowPath" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/line1" app:lineShow="true" app:switchTitle="@string/Show_AR_RTH_Route_title" app:tvContent="@string/Show_AR_RTH_Route_tips" />
+            <View android:id="@id/line2" android:layout_below="@id/csvArShowPath" android:layout_marginStart="@dimen/dp_25" style="@style/line_horizontal" />
+            <com.ipotensic.atom.views.commonview.CommonSwitchView android:id="@id/csvArShowShadow" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/line2" app:lineShow="true" app:switchTitle="@string/Show_AR_Drone_Shadow_title" app:tvContent="@string/Show_AR_Drone_Shadow_tips" />
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

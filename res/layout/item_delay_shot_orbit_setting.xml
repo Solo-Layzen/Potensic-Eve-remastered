@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:layout_width="@dimen/dp_50" android:layout_height="@dimen/dp_45"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/imgOrbitPoint" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/dp_8" android:layout_marginBottom="@dimen/dp_8" android:src="@mipmap/icon_home_bg" android:scaleType="fitXY" android:layout_marginVertical="@dimen/dp_8" />
+    <ImageView android:id="@id/imgDelete" android:layout_width="@dimen/dp_20" android:layout_height="@dimen/dp_20" android:src="@mipmap/icon_orbit_delete" android:layout_centerInParent="true" />
+</RelativeLayout>

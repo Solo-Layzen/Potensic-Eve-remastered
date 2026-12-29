@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/rlTitleView" android:background="@color/setting_title_bg" android:layout_width="match_parent" android:layout_height="@dimen/dp_48">
+        <ImageView android:id="@id/ivBack" android:padding="@dimen/dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_20" android:src="@mipmap/icon_arrow_back" />
+        <TextView android:id="@id/tvTitle" android:text="@string/Home_Support" android:layout_centerInParent="true" style="@style/font_white_bold_17" />
+        <ImageView android:id="@id/ivClose" android:padding="@dimen/dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_20" android:src="@mipmap/icon_outlined_close_white" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/flWebContainer" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/rlTitleView" />
+    <TextView android:textSize="@dimen/sp_13" android:textStyle="bold" android:textColor="@color/color_attitude_view_gray_end" android:id="@id/tvPlaceHolder" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Academy_TIPS_Network_Error" android:drawableTop="@mipmap/placeholder_no_network_white" android:drawablePadding="@dimen/dp_10" android:layout_centerInParent="true" />
+</RelativeLayout>

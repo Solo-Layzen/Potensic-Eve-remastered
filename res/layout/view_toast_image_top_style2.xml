@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.atom.common.views.ShadowLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" app:yc_cornerRadius="@dimen/dp_12" app:yc_shadowColor="@color/color_50D8D8D8" app:yc_shadowLimit="@dimen/dp_2"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/shape_c212121_12" android:layout_width="wrap_content" android:layout_height="@dimen/dp_136" android:minWidth="@dimen/dp_136">
+        <ImageView android:id="@id/imgIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/toast_progress_end" />
+        <TextView android:gravity="center" android:id="@id/tvTipContent" android:layout_marginLeft="@dimen/dp_10" android:layout_marginTop="@dimen/dp_16" android:layout_marginRight="@dimen/dp_10" android:text="text" android:layout_marginHorizontal="@dimen/dp_10" style="@style/font_white_17" />
+    </LinearLayout>
+</com.atom.common.views.ShadowLayout>

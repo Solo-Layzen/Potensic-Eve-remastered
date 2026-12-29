@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingRight="@dimen/dp_10" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_checked" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_selected_blue" />
+    <TextView android:textStyle="bold" android:id="@id/tv_content" android:layout_marginLeft="@dimen/dp_10" android:minHeight="@dimen/dp_24" style="@style/font_blue_14" />
+</LinearLayout>

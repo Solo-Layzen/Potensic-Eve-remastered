@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="@dimen/dp_260" android:layout_height="@dimen/dp_60"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/fl_take_off" android:background="@drawable/bg_flight_take_off_blue" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="@dimen/dp_0">
+        <ImageView android:layout_gravity="end" android:id="@id/iv_take_off" android:paddingLeft="@dimen/dp_1_5" android:paddingTop="@dimen/dp_2_5" android:paddingRight="@dimen/dp_1_5" android:layout_width="@dimen/dp_60" android:layout_height="@dimen/dp_60" android:src="@mipmap/flight_icon_take_off" android:paddingHorizontal="@dimen/dp_1_5" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/sp_18" android:id="@id/tv_take_off" android:text="@string/Swipe_to_Take_off" android:drawablePadding="@dimen/dp_18" android:layout_centerInParent="true" android:drawableStart="@mipmap/icon_double_arrow_left" android:paddingEnd="@dimen/dp_60" style="@style/font_white_17" />
+</RelativeLayout>

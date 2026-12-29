@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.atom.common.views.photoview.PhotoView android:id="@id/photoView" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/rootSynthesisMask" android:background="@color/black_50" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true">
+        <com.logan.gallery.view.CircleProgressView android:id="@id/synthesisProgress" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_40" android:layout_centerHorizontal="true" />
+        <TextView android:id="@id/synthesisTip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_20" android:text="@string/TIPS_Pano_photo_download" android:layout_below="@id/synthesisProgress" android:layout_centerHorizontal="true" style="@style/font_white_bold_14" />
+        <TextView android:textSize="@dimen/sp_13" android:textColor="@color/text_gray" android:id="@id/synthesisWarn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_10" android:text="@string/TIPS_Please_ensure_your_mobile_device_has_sufficient_battery_power_and_wait_patiently" android:layout_below="@id/synthesisTip" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <com.atom.common.views.StrokeTextView android:gravity="center" android:id="@id/tvRemotePreviewTip" android:visibility="gone" android:layout_marginLeft="@dimen/dp_40" android:layout_marginRight="@dimen/dp_40" android:layout_marginBottom="@dimen/dp_63" android:text="@string/PTD1_Photo_Sphere_files_cant_be_viewed_on_the_RC_Download_via_SmartTransfer_to_view" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:layout_marginHorizontal="@dimen/dp_40" app:shadow_color="@color/black_60" app:shadow_radius="2.0" app:showShadow="true" app:stroke_width="@dimen/dp_05" style="@style/font_white_13" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/panorama_lay" android:background="@drawable/bg_panorama_shape" android:paddingLeft="@dimen/dp_7" android:paddingRight="@dimen/dp_4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/dp_30" android:layout_marginBottom="@dimen/dp_40" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <ImageView android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:src="@mipmap/icon_sphericity_nor" android:layout_marginEnd="@dimen/dp_8" />
+        <TextView android:id="@id/tv_ball" android:text="@string/Album_Sphere_360_photos" style="@style/font_white_13" />
+        <ImageView android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:src="@mipmap/icon_outlined_arrow_white" android:layout_marginStart="@dimen/dp_3" />
+    </LinearLayout>
+</RelativeLayout>

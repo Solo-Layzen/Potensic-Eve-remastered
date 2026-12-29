@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingRight="@dimen/dp_25" android:layout_width="match_parent" android:layout_height="@dimen/dp_70"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/tvAboutTitle" android:text="@string/Settings_About_Device_Model_title" android:layout_centerVertical="true" style="@style/font_white_16" />
+    <ImageView android:id="@id/imgAboutLable" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/button_arrow_next" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <TextView android:textSize="@dimen/sp_16" android:textColor="@color/text_gray" android:id="@id/tvAboutMode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_15" android:text="@string/n_a" android:layout_toLeftOf="@id/imgAboutLable" android:layout_centerVertical="true" android:textAllCaps="true" />
+</RelativeLayout>

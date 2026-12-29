@@ -1,0 +1,368 @@
+.class public final Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$d;
+.super Lo86;
+.source "SourceFile"
+
+# interfaces
+.implements Lsc2;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;->initListener()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+
+# instance fields
+.field public a:I
+
+.field public final synthetic b:Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;
+
+
+# direct methods
+.method public constructor <init>(Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;Lxo0;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$d;->b:Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x2
+
+    .line 4
+    invoke-direct {p0, p1, p2}, Lo86;-><init>(ILxo0;)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;Lxo0;)Lxo0;
+    .locals 1
+
+    .line 1
+    new-instance p1, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$d;
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$d;->b:Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;
+
+    .line 4
+    .line 5
+    invoke-direct {p1, v0, p2}, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$d;-><init>(Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;Lxo0;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-object p1
+.end method
+
+.method public bridge synthetic invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 2
+    check-cast p1, Lqp0;
+
+    check-cast p2, Lxo0;
+
+    invoke-virtual {p0, p1, p2}, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$d;->invoke(Lqp0;Lxo0;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invoke(Lqp0;Lxo0;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$d;->create(Ljava/lang/Object;Lxo0;)Lxo0;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$d;
+
+    sget-object p2, Ljk6;->a:Ljk6;
+
+    invoke-virtual {p1, p2}, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$d;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 7
+
+    .line 1
+    invoke-static {}, Lbr2;->d()Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget v1, p0, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$d;->a:I
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    const/4 v3, 0x2
+
+    .line 9
+    const/4 v4, 0x1
+
+    .line 10
+    if-eqz v1, :cond_2
+
+    .line 11
+    .line 12
+    if-eq v1, v4, :cond_1
+
+    .line 13
+    .line 14
+    if-ne v1, v3, :cond_0
+
+    .line 15
+    .line 16
+    invoke-static {p1}, Lld5;->b(Ljava/lang/Object;)V
+
+    .line 17
+    .line 18
+    .line 19
+    goto :goto_2
+
+    .line 20
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    .line 21
+    .line 22
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    .line 23
+    .line 24
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 25
+    .line 26
+    .line 27
+    throw p1
+
+    .line 28
+    :cond_1
+    invoke-static {p1}, Lld5;->b(Ljava/lang/Object;)V
+
+    .line 29
+    .line 30
+    .line 31
+    goto :goto_0
+
+    .line 32
+    :cond_2
+    invoke-static {p1}, Lld5;->b(Ljava/lang/Object;)V
+
+    .line 33
+    .line 34
+    .line 35
+    iget-object p1, p0, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$d;->b:Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;
+
+    .line 36
+    .line 37
+    sget v1, Lcom/ipotensic/resource/R$string;->Toast_Loading:I
+
+    .line 38
+    .line 39
+    invoke-virtual {p1, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v1
+
+    .line 43
+    const/4 v5, 0x0
+
+    .line 44
+    invoke-static {p1, v1, v5, v3, v2}, Lcom/atom/common/base/BaseFragment;->showLoadingDialog$default(Lcom/atom/common/base/BaseFragment;Ljava/lang/String;ZILjava/lang/Object;)V
+
+    .line 45
+    .line 46
+    .line 47
+    iput v4, p0, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$d;->a:I
+
+    .line 48
+    .line 49
+    const-wide/16 v5, 0xbb8
+
+    .line 50
+    .line 51
+    invoke-static {v5, v6, p0}, Lk21;->a(JLxo0;)Ljava/lang/Object;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object p1
+
+    .line 55
+    if-ne p1, v0, :cond_3
+
+    .line 56
+    .line 57
+    goto :goto_1
+
+    .line 58
+    :cond_3
+    :goto_0
+    iget-object p1, p0, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$d;->b:Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;
+
+    .line 59
+    .line 60
+    invoke-static {p1}, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;->i0(Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;)Lm9;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object p1
+
+    .line 64
+    invoke-virtual {p1}, Lm9;->o0()Lis0;
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object p1
+
+    .line 68
+    invoke-virtual {p1}, Landroidx/lifecycle/LiveData;->getValue()Ljava/lang/Object;
+
+    .line 69
+    .line 70
+    .line 71
+    move-result-object p1
+
+    .line 72
+    check-cast p1, Ljava/lang/String;
+
+    .line 73
+    .line 74
+    if-eqz p1, :cond_6
+
+    .line 75
+    .line 76
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 77
+    .line 78
+    .line 79
+    move-result v1
+
+    .line 80
+    if-nez v1, :cond_4
+
+    .line 81
+    .line 82
+    move-object v2, p1
+
+    .line 83
+    :cond_4
+    if-eqz v2, :cond_6
+
+    .line 84
+    .line 85
+    sget-object p1, Lh;->V:Lh$d;
+
+    .line 86
+    .line 87
+    invoke-virtual {p1}, Lh$d;->a()Lh;
+
+    .line 88
+    .line 89
+    .line 90
+    move-result-object p1
+
+    .line 91
+    iput v3, p0, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$d;->a:I
+
+    .line 92
+    .line 93
+    invoke-virtual {p1, v2, v4, p0}, Lh;->t1(Ljava/lang/String;ZLxo0;)Ljava/lang/Object;
+
+    .line 94
+    .line 95
+    .line 96
+    move-result-object p1
+
+    .line 97
+    if-ne p1, v0, :cond_5
+
+    .line 98
+    .line 99
+    :goto_1
+    return-object v0
+
+    .line 100
+    :cond_5
+    :goto_2
+    check-cast p1, Lcom/ipotensic/network/model/CommResponse;
+
+    .line 101
+    .line 102
+    if-nez p1, :cond_7
+
+    .line 103
+    .line 104
+    :cond_6
+    iget-object v1, p0, Lcom/ipotensic/atom/fragments/user/A4GInfoFragment$d;->b:Lcom/ipotensic/atom/fragments/user/A4GInfoFragment;
+
+    .line 105
+    .line 106
+    invoke-virtual {v1}, Lcom/atom/common/base/BaseFragment;->dismissLoadingDialog()V
+
+    .line 107
+    .line 108
+    .line 109
+    sget-object v0, Lp72;->a:Lp72;
+
+    .line 110
+    .line 111
+    sget v2, Lcom/ipotensic/resource/R$string;->Toast_Data_refresh_failed_please_try_again_later:I
+
+    .line 112
+    .line 113
+    const/4 v4, 0x2
+
+    .line 114
+    const/4 v5, 0x0
+
+    .line 115
+    const/4 v3, 0x0
+
+    .line 116
+    invoke-static/range {v0 .. v5}, Lp72;->l(Lp72;Landroidx/fragment/app/Fragment;IIILjava/lang/Object;)V
+
+    .line 117
+    .line 118
+    .line 119
+    sget-object p1, Ljk6;->a:Ljk6;
+
+    .line 120
+    .line 121
+    :cond_7
+    sget-object p1, Ljk6;->a:Ljk6;
+
+    .line 122
+    .line 123
+    return-object p1
+.end method

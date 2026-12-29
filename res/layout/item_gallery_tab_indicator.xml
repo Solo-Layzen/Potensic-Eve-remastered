@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/main_blue_60" android:layout_width="@dimen/dp_72" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/sp_15" android:textStyle="bold" android:textColor="@drawable/text_color_tab_indicator_item" android:gravity="center" android:id="@id/tvTitle" android:background="@color/red" android:paddingLeft="@dimen/dp_0" android:paddingRight="@dimen/dp_0" android:layout_width="match_parent" android:layout_height="match_parent" android:singleLine="true" android:layout_centerInParent="true" />
+    <View android:background="@drawable/bg_tab_indicator_item_baseline" android:layout_width="@dimen/dp_20" android:layout_height="@dimen/dp_2" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

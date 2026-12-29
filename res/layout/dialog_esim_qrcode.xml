@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/layoutMain" android:background="@drawable/shape_c212121_12" android:layout_width="@dimen/dp_300" android:layout_height="@dimen/dp_300"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/imgClose" android:padding="@dimen/dp_5" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginTop="@dimen/dp_5" android:src="@mipmap/icon_close_white" android:layout_marginEnd="@dimen/dp_5" android:layout_alignParentEnd="true" />
+    <ImageView android:id="@id/qrCodeView" android:background="@color/white" android:padding="@dimen/dp_1" android:layout_width="@dimen/dp_195" android:layout_height="@dimen/dp_195" android:src="@mipmap/album_loading" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+</RelativeLayout>

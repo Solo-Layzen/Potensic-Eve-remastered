@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.atom.common.views.localplayer.LocalPlayerView android:id="@id/localPlayerView" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerHorizontal="true" />
+    <RadioGroup android:orientation="horizontal" android:id="@id/rgMode" android:layout_width="wrap_content" android:layout_height="@dimen/dp_28" android:layout_marginTop="@dimen/dp_9" android:layout_centerHorizontal="true">
+        <RadioButton android:textStyle="bold" android:textColor="@color/selector_setting_main_text_color" android:id="@id/rbStable" android:button="@null" android:text="@string/Settings_Control_Gimbal_Settings_Stable_Mode" android:shadowColor="#f5000000" android:shadowDx="0.0" android:shadowDy="2.0" android:shadowRadius="3.0" style="@style/font_white_20" />
+        <RadioButton android:textStyle="bold" android:textColor="@color/selector_setting_main_text_color" android:id="@id/rbFpv" android:layout_marginLeft="@dimen/dp_40" android:button="@null" android:text="@string/Settings_Control_Gimbal_Settings_FPV_Mode" android:shadowColor="#f5000000" android:shadowDx="0.0" android:shadowDy="2.0" android:shadowRadius="3.0" style="@style/font_white_20" />
+    </RadioGroup>
+    <ImageView android:id="@id/btn_exit" android:padding="@dimen/dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_15" android:src="@mipmap/icon_outlined_close_white" android:layout_alignParentRight="true" />
+    <ImageView android:id="@id/btn_play" android:padding="10.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_play_center" android:layout_centerInParent="true" />
+</RelativeLayout>

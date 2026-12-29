@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/vTag" android:background="@drawable/shape_orange_circle" android:layout_width="@dimen/dp_8" android:layout_height="@dimen/dp_8" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dp_10" />
+    <TextView android:id="@id/tvContent" android:paddingTop="@dimen/dp_10" android:paddingBottom="@dimen/dp_10" android:text="这是一个友好提示内容展示区域" android:layout_marginStart="@dimen/dp_12" android:layout_marginEnd="@dimen/dp_5" android:layout_toEndOf="@id/vTag" android:paddingVertical="@dimen/dp_10" style="@style/font_white_13" />
+    <TextView android:textSize="@dimen/sp_13" android:textStyle="bold" android:textColor="@color/color_007AFF" android:id="@id/tvTip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_20" android:text="" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <View android:id="@id/vDivider" android:background="@color/white_10" android:layout_width="match_parent" android:layout_height="@dimen/dp_3" android:layout_below="@id/tvContent" />
+</RelativeLayout>
