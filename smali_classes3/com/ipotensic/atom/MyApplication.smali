@@ -80,6 +80,10 @@
 .method public attachBaseContext(Landroid/content/Context;)V
     .locals 0
 
+    invoke-static {p1}, Lcom/ipotensic/atom/util/LocaleHelper;->wrap(Landroid/content/Context;)Landroid/content/Context;
+
+    move-result-object p1
+
     invoke-super {p0, p1}, Landroidx/multidex/MultiDexApplication;->attachBaseContext(Landroid/content/Context;)V
 
     invoke-static {p1}, Lcom/ipotensic/atom/Diag;->init(Landroid/content/Context;)V

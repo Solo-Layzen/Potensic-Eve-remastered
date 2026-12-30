@@ -4139,3 +4139,15 @@
     .line 45
     return-void
 .end method
+
+.method protected attachBaseContext(Landroid/content/Context;)V
+    .locals 1
+
+    invoke-static {p1}, Lcom/ipotensic/atom/util/LocaleHelper;->wrap(Landroid/content/Context;)Landroid/content/Context;
+
+    move-result-object p1
+
+    invoke-super {p0, p1}, Landroidx/appcompat/app/AppCompatActivity;->attachBaseContext(Landroid/content/Context;)V
+
+    return-void
+.end method

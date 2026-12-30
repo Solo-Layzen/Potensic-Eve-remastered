@@ -354,6 +354,12 @@
     const-string p1, "SplashActivity.onCreate: start"
     invoke-static {p0, p1}, Lcom/ipotensic/atom/Diag;->log(Landroid/content/Context;Ljava/lang/String;)V
 
+    invoke-static {p0}, Lcom/ipotensic/atom/util/LocaleHelper;->showLanguageChooserIfNeeded(Landroid/app/Activity;)Z
+    move-result v0
+    if-eqz v0, :cond_language_selected
+    return-void
+    :cond_language_selected
+
     .line 2
     .line 3
     .line 4
