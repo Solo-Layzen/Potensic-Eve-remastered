@@ -12,6 +12,7 @@ Cette version apporte plusieurs modifications et améliorations afin d'enrichir 
 
 - **Débridage de l'altitude maximale** : modification de la limite d'altitude du drone pour permettre une montée jusqu'à 800 mètres.
 - **Ajout de sons** : intégration de nouveaux effets sonores dans l'application, inspirés de ceux présents sur les drones DJI, afin d'améliorer le retour sonore et l'expérience utilisateur.
+- **Choix de la langue** : sélection Français / English au premier lancement de l'application.
 
 ## Avertissement
 
@@ -33,6 +34,7 @@ This version introduces several modifications and improvements designed to enhan
 
 - **Maximum altitude unlock**: modified the drone's altitude limit to allow it to climb up to 800 meters.
 - **Sound enhancements**: added new sound effects to the application, inspired by those found in DJI drones, providing improved audio feedback and a better user experience.
+- **Language selection**: choose French / English on first launch of the application.
 
 ## Disclaimer
 
