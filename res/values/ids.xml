@@ -3962,4 +3962,7 @@
     <id name="zxing_prewiew_size_ready" />
     <id name="zxing_status_view" />
     <id name="zxing_viewfinder_view" />
+    <id name="line_speed_unit" />
+    <id name="pullSpeedUnit" />
+    <id name="tv_speed_unit" />
 </resources>

@@ -4821,6 +4821,8 @@
 .field public static user_agreement_en:I = 0x7f100a15
 
 
+.field public static Settings_Safety_General_Settings_Speed_Unit:I = 0x7f100bfb
+
 # direct methods
 .method private constructor <init>()V
     .locals 0

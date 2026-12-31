@@ -12716,110 +12716,148 @@
 .end method
 
 .method public final m2()V
-    .locals 7
+    .locals 9
 
-    .line 1
     invoke-virtual {p0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
-
-    .line 2
-    .line 3
-    .line 4
     move-result-object v0
-
-    .line 5
     check-cast v0, Lca2;
-
-    .line 6
-    .line 7
     iget-object v1, v0, Lca2;->x:Lcom/atom/common/views/PullSelectView2;
 
-    .line 8
-    .line 9
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireActivity()Landroidx/fragment/app/FragmentActivity;
-
-    .line 10
-    .line 11
-    .line 12
     move-result-object v2
-
-    .line 13
     const-string v0, "requireActivity(...)"
-
-    .line 14
-    .line 15
     invoke-static {v2, v0}, Lzq2;->h(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 16
-    .line 17
-    .line 18
     iget-object v3, p0, Lcom/ipotensic/atom/fragments/settings/SettingSecurityFragment;->q:Ljava/util/List;
 
-    .line 19
-    .line 20
     new-instance v4, Lcom/ipotensic/atom/fragments/settings/SettingSecurityFragment$o1;
-
-    .line 21
-    .line 22
     invoke-direct {v4, p0}, Lcom/ipotensic/atom/fragments/settings/SettingSecurityFragment$o1;-><init>(Lcom/ipotensic/atom/fragments/settings/SettingSecurityFragment;)V
 
-    .line 23
-    .line 24
-    .line 25
     invoke-virtual {p0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
-
-    .line 26
-    .line 27
-    .line 28
     move-result-object v0
-
-    .line 29
     check-cast v0, Lca2;
-
-    .line 30
-    .line 31
     iget-object v5, v0, Lca2;->r:Landroidx/core/widget/NestedScrollView;
-
-    .line 32
-    .line 33
     const-string v0, "layoutSetting"
-
-    .line 34
-    .line 35
     invoke-static {v5, v0}, Lzq2;->h(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 36
-    .line 37
-    .line 38
     invoke-virtual {p0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
-
-    .line 39
-    .line 40
-    .line 41
     move-result-object v0
-
-    .line 42
     check-cast v0, Lca2;
-
-    .line 43
-    .line 44
     iget-object v6, v0, Lca2;->P:Landroid/widget/TextView;
-
-    .line 45
-    .line 46
     const-string v0, "tvCommonTitle"
-
-    .line 47
-    .line 48
     invoke-static {v6, v0}, Lzq2;->h(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 49
-    .line 50
-    .line 51
     invoke-virtual/range {v1 .. v6}, Lcom/atom/common/views/PullSelectView2;->j(Landroid/app/Activity;Ljava/util/List;Lsc2;Landroidx/core/widget/NestedScrollView;Landroid/view/View;)V
 
-    .line 52
-    .line 53
-    .line 54
+    invoke-virtual {p0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
+    move-result-object v0
+    check-cast v0, Lca2;
+    invoke-virtual {v0}, Lca2;->b()Landroid/widget/FrameLayout;
+    move-result-object v7
+
+    sget v0, Lcom/ipotensic/atom/R$id;->pullSpeedUnit:I
+    invoke-virtual {v7, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    move-result-object v1
+    check-cast v1, Lcom/atom/common/views/PullSelectView2;
+
+    new-instance v3, Ljava/util/ArrayList;
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
+    invoke-static {}, Lcom/ipotensic/atom/utils/SpeedUnitHelper;->getSpeedLabelRes()I
+    move-result v0
+
+    sget v8, Lcom/ipotensic/resource/R$string;->unit_meter_speed:I
+
+    if-ne v0, v8, :unit_ms
+
+    sget v8, Lcom/ipotensic/resource/R$string;->unit_km_speed:I
+
+    if-ne v0, v8, :unit_km
+
+    const/4 v0, 0x2
+
+    goto :unit_ready
+
+    :unit_km
+    const/4 v0, 0x1
+
+    goto :unit_ready
+
+    :unit_ms
+    const/4 v0, 0x0
+
+    :unit_ready
+
+    new-instance v6, Lcom/atom/common/model/PopTitleItem;
+    sget v8, Lcom/ipotensic/resource/R$string;->unit_meter_speed:I
+    invoke-virtual {p0, v8}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+    move-result-object v8
+    const-string v5, "getString(...)"
+    invoke-static {v8, v5}, Lzq2;->h(Ljava/lang/Object;Ljava/lang/String;)V
+    if-nez v0, :cond_ms
+    const/4 v5, 0x1
+    goto :goto_ms
+    :cond_ms
+    const/4 v5, 0x0
+    :goto_ms
+    invoke-direct {v6, v8, v5}, Lcom/atom/common/model/PopTitleItem;-><init>(Ljava/lang/String;Z)V
+    invoke-virtual {v3, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v6, Lcom/atom/common/model/PopTitleItem;
+    sget v8, Lcom/ipotensic/resource/R$string;->unit_km_speed:I
+    invoke-virtual {p0, v8}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+    move-result-object v8
+    const-string v5, "getString(...)"
+    invoke-static {v8, v5}, Lzq2;->h(Ljava/lang/Object;Ljava/lang/String;)V
+    const/4 v5, 0x1
+    if-ne v0, v5, :cond_km
+    const/4 v5, 0x1
+    goto :goto_km
+    :cond_km
+    const/4 v5, 0x0
+    :goto_km
+    invoke-direct {v6, v8, v5}, Lcom/atom/common/model/PopTitleItem;-><init>(Ljava/lang/String;Z)V
+    invoke-virtual {v3, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v6, Lcom/atom/common/model/PopTitleItem;
+    sget v8, Lcom/ipotensic/resource/R$string;->unit_mph_speed:I
+    invoke-virtual {p0, v8}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+    move-result-object v8
+    const-string v5, "getString(...)"
+    invoke-static {v8, v5}, Lzq2;->h(Ljava/lang/Object;Ljava/lang/String;)V
+    const/4 v5, 0x2
+    if-ne v0, v5, :cond_mph
+    const/4 v5, 0x1
+    goto :goto_mph
+    :cond_mph
+    const/4 v5, 0x0
+    :goto_mph
+    invoke-direct {v6, v8, v5}, Lcom/atom/common/model/PopTitleItem;-><init>(Ljava/lang/String;Z)V
+    invoke-virtual {v3, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireActivity()Landroidx/fragment/app/FragmentActivity;
+    move-result-object v2
+    const-string v0, "requireActivity(...)"
+    invoke-static {v2, v0}, Lzq2;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v4, Lcom/ipotensic/atom/fragments/settings/SettingSecurityFragment$SpeedUnitCallback;
+    invoke-direct {v4, p0}, Lcom/ipotensic/atom/fragments/settings/SettingSecurityFragment$SpeedUnitCallback;-><init>(Lcom/ipotensic/atom/fragments/settings/SettingSecurityFragment;)V
+
+    invoke-virtual {p0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
+    move-result-object v0
+    check-cast v0, Lca2;
+    iget-object v5, v0, Lca2;->r:Landroidx/core/widget/NestedScrollView;
+    const-string v0, "layoutSetting"
+    invoke-static {v5, v0}, Lzq2;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
+    move-result-object v0
+    check-cast v0, Lca2;
+    iget-object v6, v0, Lca2;->P:Landroid/widget/TextView;
+    const-string v0, "tvCommonTitle"
+    invoke-static {v6, v0}, Lzq2;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual/range {v1 .. v6}, Lcom/atom/common/views/PullSelectView2;->j(Landroid/app/Activity;Ljava/util/List;Lsc2;Landroidx/core/widget/NestedScrollView;Landroid/view/View;)V
+
     return-void
 .end method
 

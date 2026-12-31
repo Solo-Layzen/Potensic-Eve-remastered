@@ -4561,6 +4561,12 @@
 .field public static weightlessnessParam:I = 0x7f080caa
 
 
+.field public static line_speed_unit:I = 0x7f080f7a
+
+.field public static pullSpeedUnit:I = 0x7f080f7b
+
+.field public static tv_speed_unit:I = 0x7f080f7c
+
 # direct methods
 .method private constructor <init>()V
     .locals 0

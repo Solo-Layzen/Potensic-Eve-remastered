@@ -106,336 +106,67 @@
 
     .line 32
     .line 33
-    sget-object v0, Lth2;->a:Lth2;
-
-    .line 34
-    .line 35
-    invoke-virtual {v0}, Lth2;->S()Z
-
-    .line 36
-    .line 37
-    .line 38
+    const-wide v7, 0x400a3f28fca3d717L    # 3.28083989501
+    iget-object v0, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
+    invoke-virtual {v0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
+    move-result-object v0
+    check-cast v0, La82;
+    iget-object v0, v0, La82;->u:Lcom/atom/common/views/StrokeTextView;
+    new-instance v9, Ljava/lang/StringBuilder;
+    invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-virtual {v9, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    iget-object v10, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
+    invoke-static {}, Lcom/ipotensic/atom/utils/SpeedUnitHelper;->getSpeedLabelRes()I
+    move-result v11
+    invoke-virtual {v10, v11}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+    move-result-object v10
+    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v9, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v9
+    invoke-virtual {v0, v9}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    iget-object v0, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
+    invoke-virtual {v0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
+    move-result-object v0
+    check-cast v0, La82;
+    iget-object v0, v0, La82;->n:Lcom/atom/common/views/StrokeTextView;
+    new-instance v9, Ljava/lang/StringBuilder;
+    invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-virtual {v9, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    iget-object v10, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
+    invoke-static {}, Lcom/ipotensic/atom/utils/SpeedUnitHelper;->getSpeedLabelRes()I
+    move-result v11
+    invoke-virtual {v10, v11}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+    move-result-object v10
+    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v9, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v9
+    invoke-virtual {v0, v9}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-static {}, Lcom/ipotensic/atom/utils/SpeedUnitHelper;->getSpeedLabelRes()I
     move-result v0
 
-    .line 39
-    const-wide v7, 0x400a3f28fca3d717L    # 3.28083989501
+    const-wide/high16 v9, 0x3ff0000000000000L    # 1.0
 
-    .line 40
-    .line 41
-    .line 42
-    .line 43
-    .line 44
-    if-eqz v0, :cond_0
+    sget v11, Lcom/ipotensic/resource/R$string;->unit_km_speed:I
 
-    .line 45
-    .line 46
-    iget-object v0, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
+    if-ne v0, v11, :speed_a_km
 
-    .line 47
-    .line 48
-    invoke-virtual {v0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v0
-
-    .line 52
-    check-cast v0, La82;
-
-    .line 53
-    .line 54
-    iget-object v0, v0, La82;->u:Lcom/atom/common/views/StrokeTextView;
-
-    .line 55
-    .line 56
-    new-instance v9, Ljava/lang/StringBuilder;
-
-    .line 57
-    .line 58
-    invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 59
-    .line 60
-    .line 61
-    invoke-virtual {v9, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 62
-    .line 63
-    .line 64
-    iget-object v10, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
-
-    .line 65
-    .line 66
     sget v11, Lcom/ipotensic/resource/R$string;->unit_mph_speed:I
 
-    .line 67
-    .line 68
-    invoke-virtual {v10, v11}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+    if-ne v0, v11, :speed_a_mph
 
-    .line 69
-    .line 70
-    .line 71
-    move-result-object v10
+    goto :speed_a_done
 
-    .line 72
-    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :speed_a_km
+    const-wide v9, 0x400ccccccccccccdL    # 3.6
 
-    .line 73
-    .line 74
-    .line 75
-    invoke-virtual {v9, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    goto :speed_a_done
 
-    .line 76
-    .line 77
-    .line 78
-    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 79
-    .line 80
-    .line 81
-    move-result-object v9
-
-    .line 82
-    invoke-virtual {v0, v9}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 83
-    .line 84
-    .line 85
-    iget-object v0, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
-
-    .line 86
-    .line 87
-    invoke-virtual {v0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
-
-    .line 88
-    .line 89
-    .line 90
-    move-result-object v0
-
-    .line 91
-    check-cast v0, La82;
-
-    .line 92
-    .line 93
-    iget-object v0, v0, La82;->n:Lcom/atom/common/views/StrokeTextView;
-
-    .line 94
-    .line 95
-    new-instance v9, Ljava/lang/StringBuilder;
-
-    .line 96
-    .line 97
-    invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 98
-    .line 99
-    .line 100
-    invoke-virtual {v9, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 101
-    .line 102
-    .line 103
-    iget-object v10, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
-
-    .line 104
-    .line 105
-    sget v11, Lcom/ipotensic/resource/R$string;->unit_mph_speed:I
-
-    .line 106
-    .line 107
-    invoke-virtual {v10, v11}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    .line 108
-    .line 109
-    .line 110
-    move-result-object v10
-
-    .line 111
-    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 112
-    .line 113
-    .line 114
-    invoke-virtual {v9, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 115
-    .line 116
-    .line 117
-    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 118
-    .line 119
-    .line 120
-    move-result-object v9
-
-    .line 121
-    invoke-virtual {v0, v9}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 122
-    .line 123
-    .line 124
+    :speed_a_mph
     const-wide v9, 0x4001e53e8abca794L    # 2.2369356955359283
 
-    .line 125
-    .line 126
-    .line 127
-    .line 128
-    .line 129
-    goto :goto_0
-
-    .line 130
-    :cond_0
-    iget-object v0, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
-
-    .line 131
-    .line 132
-    invoke-virtual {v0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
-
-    .line 133
-    .line 134
-    .line 135
-    move-result-object v0
-
-    .line 136
-    check-cast v0, La82;
-
-    .line 137
-    .line 138
-    iget-object v0, v0, La82;->u:Lcom/atom/common/views/StrokeTextView;
-
-    .line 139
-    .line 140
-    new-instance v9, Ljava/lang/StringBuilder;
-
-    .line 141
-    .line 142
-    invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 143
-    .line 144
-    .line 145
-    invoke-virtual {v9, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 146
-    .line 147
-    .line 148
-    iget-object v10, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
-
-    .line 149
-    .line 150
-    sget v11, Lcom/ipotensic/resource/R$string;->unit_feet_speed:I
-
-    .line 151
-    .line 152
-    invoke-virtual {v10, v11}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    .line 153
-    .line 154
-    .line 155
-    move-result-object v10
-
-    .line 156
-    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 157
-    .line 158
-    .line 159
-    invoke-virtual {v9, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 160
-    .line 161
-    .line 162
-    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 163
-    .line 164
-    .line 165
-    move-result-object v9
-
-    .line 166
-    invoke-virtual {v0, v9}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 167
-    .line 168
-    .line 169
-    iget-object v0, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
-
-    .line 170
-    .line 171
-    invoke-virtual {v0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
-
-    .line 172
-    .line 173
-    .line 174
-    move-result-object v0
-
-    .line 175
-    check-cast v0, La82;
-
-    .line 176
-    .line 177
-    iget-object v0, v0, La82;->n:Lcom/atom/common/views/StrokeTextView;
-
-    .line 178
-    .line 179
-    new-instance v9, Ljava/lang/StringBuilder;
-
-    .line 180
-    .line 181
-    invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 182
-    .line 183
-    .line 184
-    invoke-virtual {v9, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 185
-    .line 186
-    .line 187
-    iget-object v10, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
-
-    .line 188
-    .line 189
-    sget v11, Lcom/ipotensic/resource/R$string;->unit_feet_speed:I
-
-    .line 190
-    .line 191
-    invoke-virtual {v10, v11}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    .line 192
-    .line 193
-    .line 194
-    move-result-object v10
-
-    .line 195
-    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 196
-    .line 197
-    .line 198
-    invoke-virtual {v9, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 199
-    .line 200
-    .line 201
-    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 202
-    .line 203
-    .line 204
-    move-result-object v9
-
-    .line 205
-    invoke-virtual {v0, v9}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 206
-    .line 207
-    .line 208
-    move-wide v9, v7
-
-    .line 209
-    :goto_0
+    :speed_a_done
     iget-object v0, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
 
     .line 210
@@ -1032,353 +763,67 @@
 
     .line 508
     .line 509
-    :cond_4
-    sget-object v0, Lan3;->b:Lan3$b;
-
-    .line 510
-    .line 511
-    invoke-virtual {v0}, Lan3$b;->a()Lan3;
-
-    .line 512
-    .line 513
-    .line 514
+:cond_4
+    iget-object v0, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
+    invoke-virtual {v0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
     move-result-object v0
-
-    .line 515
-    const-string v7, "key_is_km"
-
-    .line 516
-    .line 517
-    const/4 v8, 0x0
-
-    .line 518
-    invoke-virtual {v0, v7, v8}, Lan3;->b(Ljava/lang/String;Z)Z
-
-    .line 519
-    .line 520
-    .line 521
+    check-cast v0, La82;
+    iget-object v0, v0, La82;->u:Lcom/atom/common/views/StrokeTextView;
+    new-instance v7, Ljava/lang/StringBuilder;
+    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    iget-object v8, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
+    invoke-static {}, Lcom/ipotensic/atom/utils/SpeedUnitHelper;->getSpeedLabelRes()I
+    move-result v9
+    invoke-virtual {v8, v9}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+    move-result-object v8
+    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v7
+    invoke-virtual {v0, v7}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    iget-object v0, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
+    invoke-virtual {v0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
+    move-result-object v0
+    check-cast v0, La82;
+    iget-object v0, v0, La82;->n:Lcom/atom/common/views/StrokeTextView;
+    new-instance v7, Ljava/lang/StringBuilder;
+    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    iget-object v8, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
+    invoke-static {}, Lcom/ipotensic/atom/utils/SpeedUnitHelper;->getSpeedLabelRes()I
+    move-result v9
+    invoke-virtual {v8, v9}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+    move-result-object v8
+    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v7
+    invoke-virtual {v0, v7}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-static {}, Lcom/ipotensic/atom/utils/SpeedUnitHelper;->getSpeedLabelRes()I
     move-result v0
 
-    .line 522
-    if-eqz v0, :cond_5
+    const-wide/high16 v9, 0x3ff0000000000000L    # 1.0
 
-    .line 523
-    .line 524
-    iget-object v0, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
+    sget v11, Lcom/ipotensic/resource/R$string;->unit_km_speed:I
 
-    .line 525
-    .line 526
-    invoke-virtual {v0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
+    if-ne v0, v11, :speed_b_km
 
-    .line 527
-    .line 528
-    .line 529
-    move-result-object v0
+    sget v11, Lcom/ipotensic/resource/R$string;->unit_mph_speed:I
 
-    .line 530
-    check-cast v0, La82;
+    if-ne v0, v11, :speed_b_mph
 
-    .line 531
-    .line 532
-    iget-object v0, v0, La82;->u:Lcom/atom/common/views/StrokeTextView;
+    goto :speed_b_done
 
-    .line 533
-    .line 534
-    new-instance v7, Ljava/lang/StringBuilder;
+    :speed_b_km
+    const-wide v9, 0x400ccccccccccccdL    # 3.6
 
-    .line 535
-    .line 536
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+    goto :speed_b_done
 
-    .line 537
-    .line 538
-    .line 539
-    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    :speed_b_mph
+    const-wide v9, 0x4001e53e8abca794L    # 2.2369356955359283
 
-    .line 540
-    .line 541
-    .line 542
-    iget-object v8, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
-
-    .line 543
-    .line 544
-    sget v9, Lcom/ipotensic/resource/R$string;->unit_km_speed:I
-
-    .line 545
-    .line 546
-    invoke-virtual {v8, v9}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    .line 547
-    .line 548
-    .line 549
-    move-result-object v8
-
-    .line 550
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 551
-    .line 552
-    .line 553
-    invoke-virtual {v7, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 554
-    .line 555
-    .line 556
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 557
-    .line 558
-    .line 559
-    move-result-object v7
-
-    .line 560
-    invoke-virtual {v0, v7}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 561
-    .line 562
-    .line 563
-    iget-object v0, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
-
-    .line 564
-    .line 565
-    invoke-virtual {v0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
-
-    .line 566
-    .line 567
-    .line 568
-    move-result-object v0
-
-    .line 569
-    check-cast v0, La82;
-
-    .line 570
-    .line 571
-    iget-object v0, v0, La82;->n:Lcom/atom/common/views/StrokeTextView;
-
-    .line 572
-    .line 573
-    new-instance v7, Ljava/lang/StringBuilder;
-
-    .line 574
-    .line 575
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 576
-    .line 577
-    .line 578
-    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 579
-    .line 580
-    .line 581
-    iget-object v8, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
-
-    .line 582
-    .line 583
-    sget v9, Lcom/ipotensic/resource/R$string;->unit_km_speed:I
-
-    .line 584
-    .line 585
-    invoke-virtual {v8, v9}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    .line 586
-    .line 587
-    .line 588
-    move-result-object v8
-
-    .line 589
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 590
-    .line 591
-    .line 592
-    invoke-virtual {v7, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 593
-    .line 594
-    .line 595
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 596
-    .line 597
-    .line 598
-    move-result-object v7
-
-    .line 599
-    invoke-virtual {v0, v7}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 600
-    .line 601
-    .line 602
-    const-wide v7, 0x400ccccccccccccdL    # 3.6
-
-    .line 603
-    .line 604
-    .line 605
-    .line 606
-    .line 607
-    :goto_2
-    move-wide v9, v7
-
-    .line 608
-    goto :goto_3
-
-    .line 609
-    :cond_5
-    iget-object v0, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
-
-    .line 610
-    .line 611
-    invoke-virtual {v0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
-
-    .line 612
-    .line 613
-    .line 614
-    move-result-object v0
-
-    .line 615
-    check-cast v0, La82;
-
-    .line 616
-    .line 617
-    iget-object v0, v0, La82;->u:Lcom/atom/common/views/StrokeTextView;
-
-    .line 618
-    .line 619
-    new-instance v7, Ljava/lang/StringBuilder;
-
-    .line 620
-    .line 621
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 622
-    .line 623
-    .line 624
-    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 625
-    .line 626
-    .line 627
-    iget-object v8, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
-
-    .line 628
-    .line 629
-    sget v9, Lcom/ipotensic/resource/R$string;->unit_meter_speed:I
-
-    .line 630
-    .line 631
-    invoke-virtual {v8, v9}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    .line 632
-    .line 633
-    .line 634
-    move-result-object v8
-
-    .line 635
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 636
-    .line 637
-    .line 638
-    invoke-virtual {v7, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 639
-    .line 640
-    .line 641
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 642
-    .line 643
-    .line 644
-    move-result-object v7
-
-    .line 645
-    invoke-virtual {v0, v7}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 646
-    .line 647
-    .line 648
-    iget-object v0, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
-
-    .line 649
-    .line 650
-    invoke-virtual {v0}, Lcom/atom/common/base/BaseFragment;->getMBind()Lbw6;
-
-    .line 651
-    .line 652
-    .line 653
-    move-result-object v0
-
-    .line 654
-    check-cast v0, La82;
-
-    .line 655
-    .line 656
-    iget-object v0, v0, La82;->n:Lcom/atom/common/views/StrokeTextView;
-
-    .line 657
-    .line 658
-    new-instance v7, Ljava/lang/StringBuilder;
-
-    .line 659
-    .line 660
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 661
-    .line 662
-    .line 663
-    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 664
-    .line 665
-    .line 666
-    iget-object v8, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
-
-    .line 667
-    .line 668
-    sget v9, Lcom/ipotensic/resource/R$string;->unit_meter_speed:I
-
-    .line 669
-    .line 670
-    invoke-virtual {v8, v9}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    .line 671
-    .line 672
-    .line 673
-    move-result-object v8
-
-    .line 674
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 675
-    .line 676
-    .line 677
-    invoke-virtual {v7, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 678
-    .line 679
-    .line 680
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 681
-    .line 682
-    .line 683
-    move-result-object v7
-
-    .line 684
-    invoke-virtual {v0, v7}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 685
-    .line 686
-    .line 687
-    const-wide/high16 v7, 0x3ff0000000000000L    # 1.0
-
-    .line 688
-    .line 689
-    goto :goto_2
-
-    .line 690
-    :goto_3
+    :speed_b_done
     iget-object v0, p0, Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment$c;->a:Lcom/ipotensic/atom/fragments/replay/ReplayFlightInfoFragment;
 
     .line 691

@@ -13793,4 +13793,8 @@
     <public type="xml" name="standalone_badge_offset" id="0x7f130009" />
     <public type="xml" name="ysf_provider" id="0x7f13000a" />
     <public type="xml" name="splits0" id="0x7f13000b" />
+    <public type="id" name="line_speed_unit" id="0x7f080f7a" />
+    <public type="id" name="pullSpeedUnit" id="0x7f080f7b" />
+    <public type="id" name="tv_speed_unit" id="0x7f080f7c" />
+    <public type="string" name="Settings_Safety_General_Settings_Speed_Unit" id="0x7f100bfb" />
 </resources>
