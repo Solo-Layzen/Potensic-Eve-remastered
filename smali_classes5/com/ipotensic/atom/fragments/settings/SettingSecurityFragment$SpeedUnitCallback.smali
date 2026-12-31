@@ -51,12 +51,21 @@
 .end method
 
 .method public final invoke(ILjava/lang/String;)V
-    .locals 1
+    .locals 2
 
     const-string v0, "item"
     invoke-static {p2, v0}, Lzq2;->i(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-static {p1}, Lcom/ipotensic/atom/utils/SpeedUnitHelper;->setSpeedUnitIndex(I)V
+
+    iget-object v0, p0, Lcom/ipotensic/atom/fragments/settings/SettingSecurityFragment$SpeedUnitCallback;->a:Lcom/ipotensic/atom/fragments/settings/SettingSecurityFragment;
+    invoke-static {v0}, Lcom/ipotensic/atom/fragments/settings/SettingSecurityFragment;->M0(Lcom/ipotensic/atom/fragments/settings/SettingSecurityFragment;)Lw02;
+    move-result-object v0
+    invoke-virtual {v0}, Lw02;->E3()Landroidx/lifecycle/MutableLiveData;
+    move-result-object v0
+    invoke-virtual {v0}, Landroidx/lifecycle/LiveData;->getValue()Ljava/lang/Object;
+    move-result-object v1
+    invoke-virtual {v0, v1}, Landroidx/lifecycle/MutableLiveData;->setValue(Ljava/lang/Object;)V
 
     return-void
 .end method
