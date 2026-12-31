@@ -12767,11 +12767,11 @@
 
     sget v8, Lcom/ipotensic/resource/R$string;->unit_meter_speed:I
 
-    if-ne v0, v8, :unit_ms
+    if-eq v0, v8, :unit_ms
 
     sget v8, Lcom/ipotensic/resource/R$string;->unit_km_speed:I
 
-    if-ne v0, v8, :unit_km
+    if-eq v0, v8, :unit_km
 
     const/4 v0, 0x2
 
